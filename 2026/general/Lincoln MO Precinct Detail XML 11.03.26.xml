@@ -1,0 +1,3913 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--Election result snapshot imported from Tabulation System
+-->
+<ElectionResult>
+  <Timestamp>11/10/2026 10:32:21 AM CST</Timestamp>
+  <ElectionName>2026 General Election</ElectionName>
+  <ElectionDate>11/3/2026</ElectionDate>
+  <Region>Lincoln</Region>
+  <VoterTurnout totalVoters="45861" ballotsCast="20533" voterTurnout="44.77">
+    <Precincts>
+      <Precinct name="Troy City 1" totalVoters="2894" ballotsCast="1231" voterTurnout="42.54" percentReporting="4" />
+      <Precinct name="Troy City 2" totalVoters="2724" ballotsCast="1123" voterTurnout="41.23" percentReporting="4" />
+      <Precinct name="Troy City 3" totalVoters="3348" ballotsCast="1420" voterTurnout="42.41" percentReporting="4" />
+      <Precinct name="Troy Rural" totalVoters="2340" ballotsCast="1200" voterTurnout="51.28" percentReporting="4" />
+      <Precinct name="Birkhead" totalVoters="4120" ballotsCast="1790" voterTurnout="43.45" percentReporting="4" />
+      <Precinct name="Moscow Mills City" totalVoters="2484" ballotsCast="952" voterTurnout="38.33" percentReporting="4" />
+      <Precinct name="Moscow Mills Rural" totalVoters="6776" ballotsCast="3035" voterTurnout="44.79" percentReporting="4" />
+      <Precinct name="Zoar" totalVoters="1711" ballotsCast="731" voterTurnout="42.72" percentReporting="4" />
+      <Precinct name="Hawk Point" totalVoters="2268" ballotsCast="1112" voterTurnout="49.03" percentReporting="4" />
+      <Precinct name="Elsberry" totalVoters="2588" ballotsCast="1062" voterTurnout="41.04" percentReporting="4" />
+      <Precinct name="New Hope" totalVoters="1109" ballotsCast="571" voterTurnout="51.49" percentReporting="4" />
+      <Precinct name="Millwood" totalVoters="1312" ballotsCast="645" voterTurnout="49.16" percentReporting="4" />
+      <Precinct name="Old Monroe" totalVoters="2349" ballotsCast="1207" voterTurnout="51.38" percentReporting="4" />
+      <Precinct name="Winfield" totalVoters="4922" ballotsCast="2209" voterTurnout="44.88" percentReporting="4" />
+      <Precinct name="Brussels" totalVoters="2511" ballotsCast="1086" voterTurnout="43.25" percentReporting="4" />
+      <Precinct name="Briscoe" totalVoters="1702" ballotsCast="802" voterTurnout="47.12" percentReporting="4" />
+      <Precinct name="Whiteside" totalVoters="703" ballotsCast="357" voterTurnout="50.78" percentReporting="4" />
+      <Precinct name="FEDERAL-STATE - 01" totalVoters="0" ballotsCast="0" voterTurnout="0.00" percentReporting="8" />
+      <Precinct name="FEDERAL-STATE - 02" totalVoters="0" ballotsCast="0" voterTurnout="0.00" percentReporting="8" />
+    </Precincts>
+  </VoterTurnout>
+  <VoteCenters totalVoteCenters="16" VoteCentersPartiallyReported="0" VoteCentersCompletelyReported="16" />
+  <Contest key="1" text="FOR STATE AUDITOR" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="503">
+      <Precinct name="Troy City 1" votes="31" />
+      <Precinct name="Troy City 2" votes="26" />
+      <Precinct name="Troy City 3" votes="31" />
+      <Precinct name="Troy Rural" votes="31" />
+      <Precinct name="Birkhead" votes="52" />
+      <Precinct name="Moscow Mills City" votes="24" />
+      <Precinct name="Moscow Mills Rural" votes="72" />
+      <Precinct name="Zoar" votes="15" />
+      <Precinct name="Hawk Point" votes="25" />
+      <Precinct name="Elsberry" votes="27" />
+      <Precinct name="New Hope" votes="19" />
+      <Precinct name="Millwood" votes="13" />
+      <Precinct name="Old Monroe" votes="39" />
+      <Precinct name="Winfield" votes="44" />
+      <Precinct name="Brussels" votes="35" />
+      <Precinct name="Briscoe" votes="13" />
+      <Precinct name="Whiteside" votes="6" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="12">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="1" />
+      <Precinct name="Birkhead" votes="2" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="5" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="3" />
+      <Precinct name="Brussels" votes="1" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="SCOTT FITZPATRICK" party="REP" totalVotes="13753">
+      <VoteType name="Mail In Absentee" votes="181">
+        <Precinct name="Troy City 1" votes="16" />
+        <Precinct name="Troy City 2" votes="10" />
+        <Precinct name="Troy City 3" votes="9" />
+        <Precinct name="Troy Rural" votes="21" />
+        <Precinct name="Birkhead" votes="22" />
+        <Precinct name="Moscow Mills City" votes="5" />
+        <Precinct name="Moscow Mills Rural" votes="20" />
+        <Precinct name="Zoar" votes="11" />
+        <Precinct name="Hawk Point" votes="7" />
+        <Precinct name="Elsberry" votes="9" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="4" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="23" />
+        <Precinct name="Brussels" votes="7" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2253">
+        <Precinct name="Troy City 1" votes="227" />
+        <Precinct name="Troy City 2" votes="176" />
+        <Precinct name="Troy City 3" votes="227" />
+        <Precinct name="Troy Rural" votes="159" />
+        <Precinct name="Birkhead" votes="169" />
+        <Precinct name="Moscow Mills City" votes="79" />
+        <Precinct name="Moscow Mills Rural" votes="496" />
+        <Precinct name="Zoar" votes="105" />
+        <Precinct name="Hawk Point" votes="94" />
+        <Precinct name="Elsberry" votes="52" />
+        <Precinct name="New Hope" votes="25" />
+        <Precinct name="Millwood" votes="39" />
+        <Precinct name="Old Monroe" votes="61" />
+        <Precinct name="Winfield" votes="156" />
+        <Precinct name="Brussels" votes="90" />
+        <Precinct name="Briscoe" votes="75" />
+        <Precinct name="Whiteside" votes="23" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="11319">
+        <Precinct name="Troy City 1" votes="483" />
+        <Precinct name="Troy City 2" votes="460" />
+        <Precinct name="Troy City 3" votes="636" />
+        <Precinct name="Troy Rural" votes="643" />
+        <Precinct name="Birkhead" votes="960" />
+        <Precinct name="Moscow Mills City" votes="497" />
+        <Precinct name="Moscow Mills Rural" votes="1496" />
+        <Precinct name="Zoar" votes="406" />
+        <Precinct name="Hawk Point" votes="708" />
+        <Precinct name="Elsberry" votes="613" />
+        <Precinct name="New Hope" votes="379" />
+        <Precinct name="Millwood" votes="466" />
+        <Precinct name="Old Monroe" votes="789" />
+        <Precinct name="Winfield" votes="1361" />
+        <Precinct name="Brussels" votes="652" />
+        <Precinct name="Briscoe" votes="528" />
+        <Precinct name="Whiteside" votes="242" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="QUENTIN WILSON" party="DEM" totalVotes="5682">
+      <VoteType name="Mail In Absentee" votes="209">
+        <Precinct name="Troy City 1" votes="26" />
+        <Precinct name="Troy City 2" votes="5" />
+        <Precinct name="Troy City 3" votes="15" />
+        <Precinct name="Troy Rural" votes="19" />
+        <Precinct name="Birkhead" votes="20" />
+        <Precinct name="Moscow Mills City" votes="14" />
+        <Precinct name="Moscow Mills Rural" votes="40" />
+        <Precinct name="Zoar" votes="6" />
+        <Precinct name="Hawk Point" votes="10" />
+        <Precinct name="Elsberry" votes="12" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="17" />
+        <Precinct name="Brussels" votes="1" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="1" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1648">
+        <Precinct name="Troy City 1" votes="175" />
+        <Precinct name="Troy City 2" votes="177" />
+        <Precinct name="Troy City 3" votes="211" />
+        <Precinct name="Troy Rural" votes="113" />
+        <Precinct name="Birkhead" votes="133" />
+        <Precinct name="Moscow Mills City" votes="76" />
+        <Precinct name="Moscow Mills Rural" votes="276" />
+        <Precinct name="Zoar" votes="68" />
+        <Precinct name="Hawk Point" votes="61" />
+        <Precinct name="Elsberry" votes="50" />
+        <Precinct name="New Hope" votes="16" />
+        <Precinct name="Millwood" votes="22" />
+        <Precinct name="Old Monroe" votes="32" />
+        <Precinct name="Winfield" votes="127" />
+        <Precinct name="Brussels" votes="63" />
+        <Precinct name="Briscoe" votes="46" />
+        <Precinct name="Whiteside" votes="2" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="3825">
+        <Precinct name="Troy City 1" votes="234" />
+        <Precinct name="Troy City 2" votes="234" />
+        <Precinct name="Troy City 3" votes="243" />
+        <Precinct name="Troy Rural" votes="177" />
+        <Precinct name="Birkhead" votes="374" />
+        <Precinct name="Moscow Mills City" votes="218" />
+        <Precinct name="Moscow Mills Rural" votes="549" />
+        <Precinct name="Zoar" votes="110" />
+        <Precinct name="Hawk Point" votes="170" />
+        <Precinct name="Elsberry" votes="276" />
+        <Precinct name="New Hope" votes="114" />
+        <Precinct name="Millwood" votes="81" />
+        <Precinct name="Old Monroe" votes="246" />
+        <Precinct name="Winfield" votes="419" />
+        <Precinct name="Brussels" votes="203" />
+        <Precinct name="Briscoe" votes="109" />
+        <Precinct name="Whiteside" votes="68" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="3" text="DUSTIN COFFELL" party="LIB" totalVotes="567">
+      <VoteType name="Mail In Absentee" votes="7">
+        <Precinct name="Troy City 1" votes="1" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="1" />
+        <Precinct name="Troy Rural" votes="1" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="1" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="1" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="2" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="68">
+        <Precinct name="Troy City 1" votes="9" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="14" />
+        <Precinct name="Troy Rural" votes="1" />
+        <Precinct name="Birkhead" votes="3" />
+        <Precinct name="Moscow Mills City" votes="3" />
+        <Precinct name="Moscow Mills Rural" votes="13" />
+        <Precinct name="Zoar" votes="1" />
+        <Precinct name="Hawk Point" votes="4" />
+        <Precinct name="Elsberry" votes="1" />
+        <Precinct name="New Hope" votes="1" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="2" />
+        <Precinct name="Winfield" votes="1" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="4" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="492">
+        <Precinct name="Troy City 1" votes="27" />
+        <Precinct name="Troy City 2" votes="26" />
+        <Precinct name="Troy City 3" votes="32" />
+        <Precinct name="Troy Rural" votes="32" />
+        <Precinct name="Birkhead" votes="53" />
+        <Precinct name="Moscow Mills City" votes="34" />
+        <Precinct name="Moscow Mills Rural" votes="67" />
+        <Precinct name="Zoar" votes="9" />
+        <Precinct name="Hawk Point" votes="29" />
+        <Precinct name="Elsberry" votes="21" />
+        <Precinct name="New Hope" votes="12" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="30" />
+        <Precinct name="Winfield" votes="55" />
+        <Precinct name="Brussels" votes="32" />
+        <Precinct name="Briscoe" votes="13" />
+        <Precinct name="Whiteside" votes="10" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="8" text="FOR U.S. REPRESENTATIVE, DISTRICT 6" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="575">
+      <Precinct name="Troy City 1" votes="37" />
+      <Precinct name="Troy City 2" votes="30" />
+      <Precinct name="Troy City 3" votes="36" />
+      <Precinct name="Troy Rural" votes="37" />
+      <Precinct name="Birkhead" votes="56" />
+      <Precinct name="Moscow Mills City" votes="25" />
+      <Precinct name="Moscow Mills Rural" votes="80" />
+      <Precinct name="Zoar" votes="22" />
+      <Precinct name="Hawk Point" votes="31" />
+      <Precinct name="Elsberry" votes="23" />
+      <Precinct name="New Hope" votes="20" />
+      <Precinct name="Millwood" votes="19" />
+      <Precinct name="Old Monroe" votes="44" />
+      <Precinct name="Winfield" votes="54" />
+      <Precinct name="Brussels" votes="39" />
+      <Precinct name="Briscoe" votes="17" />
+      <Precinct name="Whiteside" votes="5" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="3">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="1" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="CHRIS STIGALL" party="REP" totalVotes="13411">
+      <VoteType name="Mail In Absentee" votes="176">
+        <Precinct name="Troy City 1" votes="15" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="9" />
+        <Precinct name="Troy Rural" votes="22" />
+        <Precinct name="Birkhead" votes="21" />
+        <Precinct name="Moscow Mills City" votes="6" />
+        <Precinct name="Moscow Mills Rural" votes="18" />
+        <Precinct name="Zoar" votes="10" />
+        <Precinct name="Hawk Point" votes="7" />
+        <Precinct name="Elsberry" votes="9" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="4" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="23" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2178">
+        <Precinct name="Troy City 1" votes="216" />
+        <Precinct name="Troy City 2" votes="169" />
+        <Precinct name="Troy City 3" votes="224" />
+        <Precinct name="Troy Rural" votes="152" />
+        <Precinct name="Birkhead" votes="166" />
+        <Precinct name="Moscow Mills City" votes="76" />
+        <Precinct name="Moscow Mills Rural" votes="478" />
+        <Precinct name="Zoar" votes="99" />
+        <Precinct name="Hawk Point" votes="91" />
+        <Precinct name="Elsberry" votes="47" />
+        <Precinct name="New Hope" votes="24" />
+        <Precinct name="Millwood" votes="39" />
+        <Precinct name="Old Monroe" votes="59" />
+        <Precinct name="Winfield" votes="153" />
+        <Precinct name="Brussels" votes="86" />
+        <Precinct name="Briscoe" votes="76" />
+        <Precinct name="Whiteside" votes="23" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="11057">
+        <Precinct name="Troy City 1" votes="480" />
+        <Precinct name="Troy City 2" votes="445" />
+        <Precinct name="Troy City 3" votes="603" />
+        <Precinct name="Troy Rural" votes="631" />
+        <Precinct name="Birkhead" votes="933" />
+        <Precinct name="Moscow Mills City" votes="482" />
+        <Precinct name="Moscow Mills Rural" votes="1476" />
+        <Precinct name="Zoar" votes="393" />
+        <Precinct name="Hawk Point" votes="690" />
+        <Precinct name="Elsberry" votes="607" />
+        <Precinct name="New Hope" votes="375" />
+        <Precinct name="Millwood" votes="449" />
+        <Precinct name="Old Monroe" votes="772" />
+        <Precinct name="Winfield" votes="1333" />
+        <Precinct name="Brussels" votes="639" />
+        <Precinct name="Briscoe" votes="515" />
+        <Precinct name="Whiteside" votes="234" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="JOSH SMEAD" party="DEM" totalVotes="5987">
+      <VoteType name="Mail In Absentee" votes="213">
+        <Precinct name="Troy City 1" votes="26" />
+        <Precinct name="Troy City 2" votes="6" />
+        <Precinct name="Troy City 3" votes="16" />
+        <Precinct name="Troy Rural" votes="18" />
+        <Precinct name="Birkhead" votes="20" />
+        <Precinct name="Moscow Mills City" votes="13" />
+        <Precinct name="Moscow Mills Rural" votes="41" />
+        <Precinct name="Zoar" votes="6" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="12" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="18" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="1" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1710">
+        <Precinct name="Troy City 1" votes="185" />
+        <Precinct name="Troy City 2" votes="183" />
+        <Precinct name="Troy City 3" votes="218" />
+        <Precinct name="Troy Rural" votes="116" />
+        <Precinct name="Birkhead" votes="140" />
+        <Precinct name="Moscow Mills City" votes="78" />
+        <Precinct name="Moscow Mills Rural" votes="291" />
+        <Precinct name="Zoar" votes="71" />
+        <Precinct name="Hawk Point" votes="61" />
+        <Precinct name="Elsberry" votes="56" />
+        <Precinct name="New Hope" votes="16" />
+        <Precinct name="Millwood" votes="21" />
+        <Precinct name="Old Monroe" votes="36" />
+        <Precinct name="Winfield" votes="128" />
+        <Precinct name="Brussels" votes="64" />
+        <Precinct name="Briscoe" votes="44" />
+        <Precinct name="Whiteside" votes="2" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="4064">
+        <Precinct name="Troy City 1" votes="241" />
+        <Precinct name="Troy City 2" votes="249" />
+        <Precinct name="Troy City 3" votes="265" />
+        <Precinct name="Troy Rural" votes="192" />
+        <Precinct name="Birkhead" votes="402" />
+        <Precinct name="Moscow Mills City" votes="234" />
+        <Precinct name="Moscow Mills Rural" votes="571" />
+        <Precinct name="Zoar" votes="121" />
+        <Precinct name="Hawk Point" votes="181" />
+        <Precinct name="Elsberry" votes="287" />
+        <Precinct name="New Hope" votes="117" />
+        <Precinct name="Millwood" votes="91" />
+        <Precinct name="Old Monroe" votes="260" />
+        <Precinct name="Winfield" votes="437" />
+        <Precinct name="Brussels" votes="222" />
+        <Precinct name="Briscoe" votes="120" />
+        <Precinct name="Whiteside" votes="74" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="3" text="ANDY MAIDMENT" party="LIB" totalVotes="534">
+      <VoteType name="Mail In Absentee" votes="7">
+        <Precinct name="Troy City 1" votes="2" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="2" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="1" />
+        <Precinct name="Moscow Mills Rural" votes="1" />
+        <Precinct name="Zoar" votes="1" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="59">
+        <Precinct name="Troy City 1" votes="7" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="11" />
+        <Precinct name="Troy Rural" votes="3" />
+        <Precinct name="Birkhead" votes="1" />
+        <Precinct name="Moscow Mills City" votes="2" />
+        <Precinct name="Moscow Mills Rural" votes="12" />
+        <Precinct name="Zoar" votes="1" />
+        <Precinct name="Hawk Point" votes="3" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="1" />
+        <Precinct name="Millwood" votes="1" />
+        <Precinct name="Old Monroe" votes="2" />
+        <Precinct name="Winfield" votes="2" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="2" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="468">
+        <Precinct name="Troy City 1" votes="21" />
+        <Precinct name="Troy City 2" votes="23" />
+        <Precinct name="Troy City 3" votes="37" />
+        <Precinct name="Troy Rural" votes="25" />
+        <Precinct name="Birkhead" votes="48" />
+        <Precinct name="Moscow Mills City" votes="33" />
+        <Precinct name="Moscow Mills Rural" votes="64" />
+        <Precinct name="Zoar" votes="6" />
+        <Precinct name="Hawk Point" votes="34" />
+        <Precinct name="Elsberry" votes="21" />
+        <Precinct name="New Hope" votes="13" />
+        <Precinct name="Millwood" votes="11" />
+        <Precinct name="Old Monroe" votes="25" />
+        <Precinct name="Winfield" votes="57" />
+        <Precinct name="Brussels" votes="25" />
+        <Precinct name="Briscoe" votes="12" />
+        <Precinct name="Whiteside" votes="13" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="4" text="KIMBERLY NIFFEN" totalVotes="2">
+      <VoteType name="Mail In Absentee" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="2">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="2" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="51" text="Unassigned Write-ins" totalVotes="0">
+      <VoteType name="Mail In Absentee" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="10" text="FOR STATE SENATOR, DISTRICT 10" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="615">
+      <Precinct name="Troy City 1" votes="43" />
+      <Precinct name="Troy City 2" votes="31" />
+      <Precinct name="Troy City 3" votes="38" />
+      <Precinct name="Troy Rural" votes="42" />
+      <Precinct name="Birkhead" votes="65" />
+      <Precinct name="Moscow Mills City" votes="31" />
+      <Precinct name="Moscow Mills Rural" votes="73" />
+      <Precinct name="Zoar" votes="21" />
+      <Precinct name="Hawk Point" votes="33" />
+      <Precinct name="Elsberry" votes="28" />
+      <Precinct name="New Hope" votes="23" />
+      <Precinct name="Millwood" votes="19" />
+      <Precinct name="Old Monroe" votes="41" />
+      <Precinct name="Winfield" votes="61" />
+      <Precinct name="Brussels" votes="41" />
+      <Precinct name="Briscoe" votes="13" />
+      <Precinct name="Whiteside" votes="12" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="8">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="1" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="2" />
+      <Precinct name="Moscow Mills Rural" votes="0" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="1" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="3" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="MIKE DEERING" party="REP" totalVotes="13859">
+      <VoteType name="Mail In Absentee" votes="185">
+        <Precinct name="Troy City 1" votes="16" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="10" />
+        <Precinct name="Troy Rural" votes="22" />
+        <Precinct name="Birkhead" votes="21" />
+        <Precinct name="Moscow Mills City" votes="6" />
+        <Precinct name="Moscow Mills Rural" votes="20" />
+        <Precinct name="Zoar" votes="15" />
+        <Precinct name="Hawk Point" votes="6" />
+        <Precinct name="Elsberry" votes="8" />
+        <Precinct name="New Hope" votes="2" />
+        <Precinct name="Millwood" votes="4" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="23" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2257">
+        <Precinct name="Troy City 1" votes="221" />
+        <Precinct name="Troy City 2" votes="181" />
+        <Precinct name="Troy City 3" votes="235" />
+        <Precinct name="Troy Rural" votes="158" />
+        <Precinct name="Birkhead" votes="170" />
+        <Precinct name="Moscow Mills City" votes="79" />
+        <Precinct name="Moscow Mills Rural" votes="497" />
+        <Precinct name="Zoar" votes="104" />
+        <Precinct name="Hawk Point" votes="94" />
+        <Precinct name="Elsberry" votes="48" />
+        <Precinct name="New Hope" votes="25" />
+        <Precinct name="Millwood" votes="37" />
+        <Precinct name="Old Monroe" votes="60" />
+        <Precinct name="Winfield" votes="154" />
+        <Precinct name="Brussels" votes="91" />
+        <Precinct name="Briscoe" votes="80" />
+        <Precinct name="Whiteside" votes="23" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="11417">
+        <Precinct name="Troy City 1" votes="494" />
+        <Precinct name="Troy City 2" votes="454" />
+        <Precinct name="Troy City 3" votes="648" />
+        <Precinct name="Troy Rural" votes="647" />
+        <Precinct name="Birkhead" votes="964" />
+        <Precinct name="Moscow Mills City" votes="493" />
+        <Precinct name="Moscow Mills Rural" votes="1532" />
+        <Precinct name="Zoar" votes="400" />
+        <Precinct name="Hawk Point" votes="714" />
+        <Precinct name="Elsberry" votes="622" />
+        <Precinct name="New Hope" votes="383" />
+        <Precinct name="Millwood" votes="465" />
+        <Precinct name="Old Monroe" votes="802" />
+        <Precinct name="Winfield" votes="1366" />
+        <Precinct name="Brussels" votes="665" />
+        <Precinct name="Briscoe" votes="532" />
+        <Precinct name="Whiteside" votes="236" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="JOHN WELLS" party="DEM" totalVotes="6014">
+      <VoteType name="Mail In Absentee" votes="210">
+        <Precinct name="Troy City 1" votes="27" />
+        <Precinct name="Troy City 2" votes="6" />
+        <Precinct name="Troy City 3" votes="15" />
+        <Precinct name="Troy Rural" votes="20" />
+        <Precinct name="Birkhead" votes="19" />
+        <Precinct name="Moscow Mills City" votes="13" />
+        <Precinct name="Moscow Mills Rural" votes="41" />
+        <Precinct name="Zoar" votes="4" />
+        <Precinct name="Hawk Point" votes="12" />
+        <Precinct name="Elsberry" votes="11" />
+        <Precinct name="New Hope" votes="3" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="19" />
+        <Precinct name="Brussels" votes="1" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="1" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1693">
+        <Precinct name="Troy City 1" votes="185" />
+        <Precinct name="Troy City 2" votes="182" />
+        <Precinct name="Troy City 3" votes="215" />
+        <Precinct name="Troy Rural" votes="111" />
+        <Precinct name="Birkhead" votes="137" />
+        <Precinct name="Moscow Mills City" votes="77" />
+        <Precinct name="Moscow Mills Rural" votes="286" />
+        <Precinct name="Zoar" votes="68" />
+        <Precinct name="Hawk Point" votes="64" />
+        <Precinct name="Elsberry" votes="55" />
+        <Precinct name="New Hope" votes="16" />
+        <Precinct name="Millwood" votes="22" />
+        <Precinct name="Old Monroe" votes="36" />
+        <Precinct name="Winfield" votes="129" />
+        <Precinct name="Brussels" votes="62" />
+        <Precinct name="Briscoe" votes="46" />
+        <Precinct name="Whiteside" votes="2" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="4111">
+        <Precinct name="Troy City 1" votes="240" />
+        <Precinct name="Troy City 2" votes="258" />
+        <Precinct name="Troy City 3" votes="258" />
+        <Precinct name="Troy Rural" votes="199" />
+        <Precinct name="Birkhead" votes="410" />
+        <Precinct name="Moscow Mills City" votes="248" />
+        <Precinct name="Moscow Mills Rural" votes="581" />
+        <Precinct name="Zoar" votes="118" />
+        <Precinct name="Hawk Point" votes="184" />
+        <Precinct name="Elsberry" votes="290" />
+        <Precinct name="New Hope" votes="117" />
+        <Precinct name="Millwood" votes="85" />
+        <Precinct name="Old Monroe" votes="260" />
+        <Precinct name="Winfield" votes="453" />
+        <Precinct name="Brussels" votes="219" />
+        <Precinct name="Briscoe" votes="116" />
+        <Precinct name="Whiteside" votes="75" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="23" text="FOR STATE REPRESENTATIVE, DISTRICT 40" voteFor="1" isQuestion="false" precinctsReporting="10" precinctsReported="10">
+    <VoteType name="Undervotes" votes="203">
+      <Precinct name="Birkhead" votes="6" />
+      <Precinct name="Hawk Point" votes="38" />
+      <Precinct name="Elsberry" votes="24" />
+      <Precinct name="New Hope" votes="15" />
+      <Precinct name="Millwood" votes="12" />
+      <Precinct name="Old Monroe" votes="26" />
+      <Precinct name="Winfield" votes="57" />
+      <Precinct name="Brussels" votes="11" />
+      <Precinct name="Briscoe" votes="4" />
+      <Precinct name="Whiteside" votes="10" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="3">
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="1" />
+      <Precinct name="Millwood" votes="1" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="CHAD PERKINS" party="REP" totalVotes="5178">
+      <VoteType name="Mail In Absentee" votes="52">
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Hawk Point" votes="7" />
+        <Precinct name="Elsberry" votes="8" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="3" />
+        <Precinct name="Old Monroe" votes="3" />
+        <Precinct name="Winfield" votes="22" />
+        <Precinct name="Brussels" votes="1" />
+        <Precinct name="Briscoe" votes="3" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="471">
+        <Precinct name="Birkhead" votes="10" />
+        <Precinct name="Hawk Point" votes="92" />
+        <Precinct name="Elsberry" votes="48" />
+        <Precinct name="New Hope" votes="25" />
+        <Precinct name="Millwood" votes="35" />
+        <Precinct name="Old Monroe" votes="42" />
+        <Precinct name="Winfield" votes="152" />
+        <Precinct name="Brussels" votes="22" />
+        <Precinct name="Briscoe" votes="23" />
+        <Precinct name="Whiteside" votes="22" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="4655">
+        <Precinct name="Birkhead" votes="106" />
+        <Precinct name="Hawk Point" votes="699" />
+        <Precinct name="Elsberry" votes="609" />
+        <Precinct name="New Hope" votes="379" />
+        <Precinct name="Millwood" votes="405" />
+        <Precinct name="Old Monroe" votes="531" />
+        <Precinct name="Winfield" votes="1334" />
+        <Precinct name="Brussels" votes="190" />
+        <Precinct name="Briscoe" votes="176" />
+        <Precinct name="Whiteside" votes="226" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="THOMAS D McBETH" party="DEM" totalVotes="1829">
+      <VoteType name="Mail In Absentee" votes="63">
+        <Precinct name="Birkhead" votes="3" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="11" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="11" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="18" />
+        <Precinct name="Brussels" votes="1" />
+        <Precinct name="Briscoe" votes="2" />
+        <Precinct name="Whiteside" votes="1" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="321">
+        <Precinct name="Birkhead" votes="5" />
+        <Precinct name="Hawk Point" votes="61" />
+        <Precinct name="Elsberry" votes="52" />
+        <Precinct name="New Hope" votes="16" />
+        <Precinct name="Millwood" votes="20" />
+        <Precinct name="Old Monroe" votes="26" />
+        <Precinct name="Winfield" votes="128" />
+        <Precinct name="Brussels" votes="9" />
+        <Precinct name="Briscoe" votes="2" />
+        <Precinct name="Whiteside" votes="2" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="1445">
+        <Precinct name="Birkhead" votes="39" />
+        <Precinct name="Hawk Point" votes="174" />
+        <Precinct name="Elsberry" votes="279" />
+        <Precinct name="New Hope" votes="115" />
+        <Precinct name="Millwood" votes="78" />
+        <Precinct name="Old Monroe" votes="172" />
+        <Precinct name="Winfield" votes="427" />
+        <Precinct name="Brussels" votes="64" />
+        <Precinct name="Briscoe" votes="25" />
+        <Precinct name="Whiteside" votes="72" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="3" text="SHERI JAY" party="LIB" totalVotes="218">
+      <VoteType name="Mail In Absentee" votes="2">
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="2" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="15">
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Hawk Point" votes="4" />
+        <Precinct name="Elsberry" votes="1" />
+        <Precinct name="New Hope" votes="1" />
+        <Precinct name="Millwood" votes="1" />
+        <Precinct name="Old Monroe" votes="4" />
+        <Precinct name="Winfield" votes="3" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="1" />
+        <Precinct name="Whiteside" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="201">
+        <Precinct name="Birkhead" votes="4" />
+        <Precinct name="Hawk Point" votes="25" />
+        <Precinct name="Elsberry" votes="30" />
+        <Precinct name="New Hope" votes="14" />
+        <Precinct name="Millwood" votes="11" />
+        <Precinct name="Old Monroe" votes="23" />
+        <Precinct name="Winfield" votes="63" />
+        <Precinct name="Brussels" votes="9" />
+        <Precinct name="Briscoe" votes="5" />
+        <Precinct name="Whiteside" votes="17" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="9" text="FOR STATE REPRESENTATIVE, DISTRICT 41" voteFor="1" isQuestion="false" precinctsReporting="12" precinctsReported="12">
+    <VoteType name="Undervotes" votes="311">
+      <Precinct name="Troy City 1" votes="29" />
+      <Precinct name="Troy City 2" votes="33" />
+      <Precinct name="Troy City 3" votes="32" />
+      <Precinct name="Troy Rural" votes="31" />
+      <Precinct name="Birkhead" votes="42" />
+      <Precinct name="Moscow Mills City" votes="24" />
+      <Precinct name="Moscow Mills Rural" votes="65" />
+      <Precinct name="Zoar" votes="15" />
+      <Precinct name="Millwood" votes="1" />
+      <Precinct name="Old Monroe" votes="11" />
+      <Precinct name="Brussels" votes="21" />
+      <Precinct name="Briscoe" votes="7" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="3">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="1" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="1" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="1" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+    </VoteType>
+    <Choice key="1" text="DOYLE JUSTUS" party="REP" totalVotes="8517">
+      <VoteType name="Mail In Absentee" votes="129">
+        <Precinct name="Troy City 1" votes="15" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="10" />
+        <Precinct name="Troy Rural" votes="21" />
+        <Precinct name="Birkhead" votes="22" />
+        <Precinct name="Moscow Mills City" votes="5" />
+        <Precinct name="Moscow Mills Rural" votes="20" />
+        <Precinct name="Zoar" votes="15" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="3" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="3" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1792">
+        <Precinct name="Troy City 1" votes="228" />
+        <Precinct name="Troy City 2" votes="178" />
+        <Precinct name="Troy City 3" votes="232" />
+        <Precinct name="Troy Rural" votes="164" />
+        <Precinct name="Birkhead" votes="165" />
+        <Precinct name="Moscow Mills City" votes="76" />
+        <Precinct name="Moscow Mills Rural" votes="500" />
+        <Precinct name="Zoar" votes="101" />
+        <Precinct name="Millwood" votes="2" />
+        <Precinct name="Old Monroe" votes="22" />
+        <Precinct name="Brussels" votes="69" />
+        <Precinct name="Briscoe" votes="55" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="6596">
+        <Precinct name="Troy City 1" votes="488" />
+        <Precinct name="Troy City 2" votes="455" />
+        <Precinct name="Troy City 3" votes="621" />
+        <Precinct name="Troy Rural" votes="657" />
+        <Precinct name="Birkhead" votes="849" />
+        <Precinct name="Moscow Mills City" votes="485" />
+        <Precinct name="Moscow Mills Rural" votes="1511" />
+        <Precinct name="Zoar" votes="397" />
+        <Precinct name="Millwood" votes="55" />
+        <Precinct name="Old Monroe" votes="253" />
+        <Precinct name="Brussels" votes="466" />
+        <Precinct name="Briscoe" votes="359" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="MATTHEW BEGER" party="DEM" totalVotes="3878">
+      <VoteType name="Mail In Absentee" votes="143">
+        <Precinct name="Troy City 1" votes="24" />
+        <Precinct name="Troy City 2" votes="5" />
+        <Precinct name="Troy City 3" votes="16" />
+        <Precinct name="Troy Rural" votes="19" />
+        <Precinct name="Birkhead" votes="17" />
+        <Precinct name="Moscow Mills City" votes="14" />
+        <Precinct name="Moscow Mills Rural" votes="39" />
+        <Precinct name="Zoar" votes="3" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1308">
+        <Precinct name="Troy City 1" votes="174" />
+        <Precinct name="Troy City 2" votes="176" />
+        <Precinct name="Troy City 3" votes="207" />
+        <Precinct name="Troy Rural" votes="104" />
+        <Precinct name="Birkhead" votes="126" />
+        <Precinct name="Moscow Mills City" votes="78" />
+        <Precinct name="Moscow Mills Rural" votes="273" />
+        <Precinct name="Zoar" votes="70" />
+        <Precinct name="Millwood" votes="3" />
+        <Precinct name="Old Monroe" votes="3" />
+        <Precinct name="Brussels" votes="54" />
+        <Precinct name="Briscoe" votes="40" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="2427">
+        <Precinct name="Troy City 1" votes="225" />
+        <Precinct name="Troy City 2" votes="230" />
+        <Precinct name="Troy City 3" votes="256" />
+        <Precinct name="Troy Rural" votes="172" />
+        <Precinct name="Birkhead" votes="345" />
+        <Precinct name="Moscow Mills City" votes="236" />
+        <Precinct name="Moscow Mills Rural" votes="539" />
+        <Precinct name="Zoar" votes="115" />
+        <Precinct name="Millwood" votes="5" />
+        <Precinct name="Old Monroe" votes="78" />
+        <Precinct name="Brussels" votes="146" />
+        <Precinct name="Briscoe" votes="80" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="3" text="DALTON P. JOHNSON" party="LIB" totalVotes="376">
+      <VoteType name="Mail In Absentee" votes="8">
+        <Precinct name="Troy City 1" votes="3" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="2" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="1" />
+        <Precinct name="Moscow Mills Rural" votes="1" />
+        <Precinct name="Zoar" votes="1" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="59">
+        <Precinct name="Troy City 1" votes="14" />
+        <Precinct name="Troy City 2" votes="6" />
+        <Precinct name="Troy City 3" votes="11" />
+        <Precinct name="Troy Rural" votes="4" />
+        <Precinct name="Birkhead" votes="3" />
+        <Precinct name="Moscow Mills City" votes="2" />
+        <Precinct name="Moscow Mills Rural" votes="14" />
+        <Precinct name="Zoar" votes="2" />
+        <Precinct name="Millwood" votes="1" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="2" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="309">
+        <Precinct name="Troy City 1" votes="30" />
+        <Precinct name="Troy City 2" votes="30" />
+        <Precinct name="Troy City 3" votes="34" />
+        <Precinct name="Troy Rural" votes="26" />
+        <Precinct name="Birkhead" votes="47" />
+        <Precinct name="Moscow Mills City" votes="30" />
+        <Precinct name="Moscow Mills Rural" votes="69" />
+        <Precinct name="Zoar" votes="11" />
+        <Precinct name="Millwood" votes="1" />
+        <Precinct name="Old Monroe" votes="8" />
+        <Precinct name="Brussels" votes="16" />
+        <Precinct name="Briscoe" votes="7" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="6" text="FOR ASSOCIATE CIRCUIT JUDGE, DIV. II" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4374">
+      <Precinct name="Troy City 1" votes="342" />
+      <Precinct name="Troy City 2" votes="270" />
+      <Precinct name="Troy City 3" votes="322" />
+      <Precinct name="Troy Rural" votes="264" />
+      <Precinct name="Birkhead" votes="403" />
+      <Precinct name="Moscow Mills City" votes="214" />
+      <Precinct name="Moscow Mills Rural" votes="671" />
+      <Precinct name="Zoar" votes="148" />
+      <Precinct name="Hawk Point" votes="226" />
+      <Precinct name="Elsberry" votes="217" />
+      <Precinct name="New Hope" votes="104" />
+      <Precinct name="Millwood" votes="97" />
+      <Precinct name="Old Monroe" votes="193" />
+      <Precinct name="Winfield" votes="435" />
+      <Precinct name="Brussels" votes="242" />
+      <Precinct name="Briscoe" votes="167" />
+      <Precinct name="Whiteside" votes="59" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="4">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="2" />
+      <Precinct name="Moscow Mills Rural" votes="0" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="1" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="0" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="1" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="REBECCA A RICHARDSON" party="REP" totalVotes="15795">
+      <VoteType name="Mail In Absentee" votes="260">
+        <Precinct name="Troy City 1" votes="23" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="14" />
+        <Precinct name="Troy Rural" votes="30" />
+        <Precinct name="Birkhead" votes="28" />
+        <Precinct name="Moscow Mills City" votes="11" />
+        <Precinct name="Moscow Mills Rural" votes="37" />
+        <Precinct name="Zoar" votes="15" />
+        <Precinct name="Hawk Point" votes="9" />
+        <Precinct name="Elsberry" votes="15" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="6" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="36" />
+        <Precinct name="Brussels" votes="5" />
+        <Precinct name="Briscoe" votes="7" />
+        <Precinct name="Whiteside" votes="5" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2619">
+        <Precinct name="Troy City 1" votes="254" />
+        <Precinct name="Troy City 2" votes="231" />
+        <Precinct name="Troy City 3" votes="293" />
+        <Precinct name="Troy Rural" votes="183" />
+        <Precinct name="Birkhead" votes="203" />
+        <Precinct name="Moscow Mills City" votes="95" />
+        <Precinct name="Moscow Mills Rural" votes="551" />
+        <Precinct name="Zoar" votes="108" />
+        <Precinct name="Hawk Point" votes="98" />
+        <Precinct name="Elsberry" votes="67" />
+        <Precinct name="New Hope" votes="25" />
+        <Precinct name="Millwood" votes="47" />
+        <Precinct name="Old Monroe" votes="76" />
+        <Precinct name="Winfield" votes="182" />
+        <Precinct name="Brussels" votes="104" />
+        <Precinct name="Briscoe" votes="82" />
+        <Precinct name="Whiteside" votes="20" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12916">
+        <Precinct name="Troy City 1" votes="586" />
+        <Precinct name="Troy City 2" votes="591" />
+        <Precinct name="Troy City 3" votes="765" />
+        <Precinct name="Troy Rural" votes="695" />
+        <Precinct name="Birkhead" votes="1117" />
+        <Precinct name="Moscow Mills City" votes="607" />
+        <Precinct name="Moscow Mills Rural" votes="1722" />
+        <Precinct name="Zoar" votes="447" />
+        <Precinct name="Hawk Point" votes="764" />
+        <Precinct name="Elsberry" votes="748" />
+        <Precinct name="New Hope" votes="426" />
+        <Precinct name="Millwood" votes="487" />
+        <Precinct name="Old Monroe" votes="922" />
+        <Precinct name="Winfield" votes="1514" />
+        <Precinct name="Brussels" votes="715" />
+        <Precinct name="Briscoe" votes="541" />
+        <Precinct name="Whiteside" votes="269" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="3" text="FOR ASSOCIATE CIRCUIT JUDGE, DIV. III" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4525">
+      <Precinct name="Troy City 1" votes="345" />
+      <Precinct name="Troy City 2" votes="281" />
+      <Precinct name="Troy City 3" votes="335" />
+      <Precinct name="Troy Rural" votes="279" />
+      <Precinct name="Birkhead" votes="415" />
+      <Precinct name="Moscow Mills City" votes="222" />
+      <Precinct name="Moscow Mills Rural" votes="687" />
+      <Precinct name="Zoar" votes="153" />
+      <Precinct name="Hawk Point" votes="224" />
+      <Precinct name="Elsberry" votes="212" />
+      <Precinct name="New Hope" votes="110" />
+      <Precinct name="Millwood" votes="99" />
+      <Precinct name="Old Monroe" votes="219" />
+      <Precinct name="Winfield" votes="463" />
+      <Precinct name="Brussels" votes="254" />
+      <Precinct name="Briscoe" votes="167" />
+      <Precinct name="Whiteside" votes="60" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="2">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="0" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="1" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="0" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="MICHAEL JACOBS" party="REP" totalVotes="15657">
+      <VoteType name="Mail In Absentee" votes="260">
+        <Precinct name="Troy City 1" votes="22" />
+        <Precinct name="Troy City 2" votes="8" />
+        <Precinct name="Troy City 3" votes="14" />
+        <Precinct name="Troy Rural" votes="29" />
+        <Precinct name="Birkhead" votes="27" />
+        <Precinct name="Moscow Mills City" votes="11" />
+        <Precinct name="Moscow Mills Rural" votes="37" />
+        <Precinct name="Zoar" votes="14" />
+        <Precinct name="Hawk Point" votes="9" />
+        <Precinct name="Elsberry" votes="15" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="36" />
+        <Precinct name="Brussels" votes="5" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="5" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2583">
+        <Precinct name="Troy City 1" votes="251" />
+        <Precinct name="Troy City 2" votes="230" />
+        <Precinct name="Troy City 3" votes="288" />
+        <Precinct name="Troy Rural" votes="179" />
+        <Precinct name="Birkhead" votes="197" />
+        <Precinct name="Moscow Mills City" votes="94" />
+        <Precinct name="Moscow Mills Rural" votes="544" />
+        <Precinct name="Zoar" votes="106" />
+        <Precinct name="Hawk Point" votes="103" />
+        <Precinct name="Elsberry" votes="66" />
+        <Precinct name="New Hope" votes="24" />
+        <Precinct name="Millwood" votes="44" />
+        <Precinct name="Old Monroe" votes="74" />
+        <Precinct name="Winfield" votes="178" />
+        <Precinct name="Brussels" votes="104" />
+        <Precinct name="Briscoe" votes="81" />
+        <Precinct name="Whiteside" votes="20" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12814">
+        <Precinct name="Troy City 1" votes="590" />
+        <Precinct name="Troy City 2" votes="583" />
+        <Precinct name="Troy City 3" votes="760" />
+        <Precinct name="Troy Rural" votes="685" />
+        <Precinct name="Birkhead" votes="1116" />
+        <Precinct name="Moscow Mills City" votes="604" />
+        <Precinct name="Moscow Mills Rural" votes="1710" />
+        <Precinct name="Zoar" votes="446" />
+        <Precinct name="Hawk Point" votes="761" />
+        <Precinct name="Elsberry" votes="754" />
+        <Precinct name="New Hope" votes="420" />
+        <Precinct name="Millwood" votes="483" />
+        <Precinct name="Old Monroe" votes="898" />
+        <Precinct name="Winfield" votes="1490" />
+        <Precinct name="Brussels" votes="704" />
+        <Precinct name="Briscoe" votes="541" />
+        <Precinct name="Whiteside" votes="269" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="2" text="FOR PRESIDING COMMISSIONER" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4354">
+      <Precinct name="Troy City 1" votes="334" />
+      <Precinct name="Troy City 2" votes="271" />
+      <Precinct name="Troy City 3" votes="324" />
+      <Precinct name="Troy Rural" votes="253" />
+      <Precinct name="Birkhead" votes="392" />
+      <Precinct name="Moscow Mills City" votes="220" />
+      <Precinct name="Moscow Mills Rural" votes="652" />
+      <Precinct name="Zoar" votes="147" />
+      <Precinct name="Hawk Point" votes="212" />
+      <Precinct name="Elsberry" votes="208" />
+      <Precinct name="New Hope" votes="119" />
+      <Precinct name="Millwood" votes="106" />
+      <Precinct name="Old Monroe" votes="188" />
+      <Precinct name="Winfield" votes="432" />
+      <Precinct name="Brussels" votes="250" />
+      <Precinct name="Briscoe" votes="177" />
+      <Precinct name="Whiteside" votes="69" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="6">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="1" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="1" />
+      <Precinct name="Moscow Mills Rural" votes="1" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="1" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="JOE KAIMANN" party="REP" totalVotes="15496">
+      <VoteType name="Mail In Absentee" votes="263">
+        <Precinct name="Troy City 1" votes="22" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="14" />
+        <Precinct name="Troy Rural" votes="28" />
+        <Precinct name="Birkhead" votes="29" />
+        <Precinct name="Moscow Mills City" votes="10" />
+        <Precinct name="Moscow Mills Rural" votes="40" />
+        <Precinct name="Zoar" votes="16" />
+        <Precinct name="Hawk Point" votes="10" />
+        <Precinct name="Elsberry" votes="18" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="7" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="35" />
+        <Precinct name="Brussels" votes="5" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="2" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2544">
+        <Precinct name="Troy City 1" votes="250" />
+        <Precinct name="Troy City 2" votes="218" />
+        <Precinct name="Troy City 3" votes="283" />
+        <Precinct name="Troy Rural" votes="179" />
+        <Precinct name="Birkhead" votes="199" />
+        <Precinct name="Moscow Mills City" votes="94" />
+        <Precinct name="Moscow Mills Rural" votes="535" />
+        <Precinct name="Zoar" votes="111" />
+        <Precinct name="Hawk Point" votes="103" />
+        <Precinct name="Elsberry" votes="64" />
+        <Precinct name="New Hope" votes="21" />
+        <Precinct name="Millwood" votes="39" />
+        <Precinct name="Old Monroe" votes="79" />
+        <Precinct name="Winfield" votes="176" />
+        <Precinct name="Brussels" votes="97" />
+        <Precinct name="Briscoe" votes="77" />
+        <Precinct name="Whiteside" votes="19" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12689">
+        <Precinct name="Troy City 1" votes="581" />
+        <Precinct name="Troy City 2" votes="584" />
+        <Precinct name="Troy City 3" votes="752" />
+        <Precinct name="Troy Rural" votes="684" />
+        <Precinct name="Birkhead" votes="1102" />
+        <Precinct name="Moscow Mills City" votes="597" />
+        <Precinct name="Moscow Mills Rural" votes="1700" />
+        <Precinct name="Zoar" votes="443" />
+        <Precinct name="Hawk Point" votes="761" />
+        <Precinct name="Elsberry" votes="738" />
+        <Precinct name="New Hope" votes="406" />
+        <Precinct name="Millwood" votes="464" />
+        <Precinct name="Old Monroe" votes="916" />
+        <Precinct name="Winfield" votes="1511" />
+        <Precinct name="Brussels" votes="702" />
+        <Precinct name="Briscoe" votes="505" />
+        <Precinct name="Whiteside" votes="243" />
+      </VoteType>
+    </Choice>
+    <Choice key="3" text="MICHAEL HOWARD" totalVotes="5">
+      <VoteType name="Mail In Absentee" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="3">
+        <Precinct name="Troy City 1" votes="1" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="1" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="1" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="2">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="1" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="1" />
+      </VoteType>
+    </Choice>
+    <Choice key="4" text="STEPHANIE BEGER" totalVotes="261">
+      <VoteType name="Mail In Absentee" votes="3">
+        <Precinct name="Troy City 1" votes="1" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="1" />
+        <Precinct name="Whiteside" votes="1" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="103">
+        <Precinct name="Troy City 1" votes="9" />
+        <Precinct name="Troy City 2" votes="8" />
+        <Precinct name="Troy City 3" votes="18" />
+        <Precinct name="Troy Rural" votes="10" />
+        <Precinct name="Birkhead" votes="7" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="27" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="5" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="2" />
+        <Precinct name="Old Monroe" votes="1" />
+        <Precinct name="Winfield" votes="6" />
+        <Precinct name="Brussels" votes="3" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="1" />
+      </VoteType>
+      <VoteType name="Election Day" votes="155">
+        <Precinct name="Troy City 1" votes="6" />
+        <Precinct name="Troy City 2" votes="8" />
+        <Precinct name="Troy City 3" votes="4" />
+        <Precinct name="Troy Rural" votes="13" />
+        <Precinct name="Birkhead" votes="16" />
+        <Precinct name="Moscow Mills City" votes="6" />
+        <Precinct name="Moscow Mills Rural" votes="20" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="3" />
+        <Precinct name="Elsberry" votes="13" />
+        <Precinct name="New Hope" votes="7" />
+        <Precinct name="Millwood" votes="11" />
+        <Precinct name="Old Monroe" votes="8" />
+        <Precinct name="Winfield" votes="9" />
+        <Precinct name="Brussels" votes="5" />
+        <Precinct name="Briscoe" votes="14" />
+        <Precinct name="Whiteside" votes="12" />
+      </VoteType>
+    </Choice>
+    <Choice key="51" text="Unassigned Write-ins" totalVotes="0">
+      <VoteType name="Mail In Absentee" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="0">
+        <Precinct name="Troy City 1" votes="0" />
+        <Precinct name="Troy City 2" votes="0" />
+        <Precinct name="Troy City 3" votes="0" />
+        <Precinct name="Troy Rural" votes="0" />
+        <Precinct name="Birkhead" votes="0" />
+        <Precinct name="Moscow Mills City" votes="0" />
+        <Precinct name="Moscow Mills Rural" votes="0" />
+        <Precinct name="Zoar" votes="0" />
+        <Precinct name="Hawk Point" votes="0" />
+        <Precinct name="Elsberry" votes="0" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="0" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+        <Precinct name="Briscoe" votes="0" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="5" text="FOR COUNTY CLERK" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4456">
+      <Precinct name="Troy City 1" votes="344" />
+      <Precinct name="Troy City 2" votes="277" />
+      <Precinct name="Troy City 3" votes="339" />
+      <Precinct name="Troy Rural" votes="264" />
+      <Precinct name="Birkhead" votes="406" />
+      <Precinct name="Moscow Mills City" votes="216" />
+      <Precinct name="Moscow Mills Rural" votes="685" />
+      <Precinct name="Zoar" votes="149" />
+      <Precinct name="Hawk Point" votes="216" />
+      <Precinct name="Elsberry" votes="218" />
+      <Precinct name="New Hope" votes="115" />
+      <Precinct name="Millwood" votes="100" />
+      <Precinct name="Old Monroe" votes="198" />
+      <Precinct name="Winfield" votes="446" />
+      <Precinct name="Brussels" votes="249" />
+      <Precinct name="Briscoe" votes="176" />
+      <Precinct name="Whiteside" votes="58" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="2">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="1" />
+      <Precinct name="Moscow Mills Rural" votes="0" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="0" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="KENNETH SCHULTE" party="REP" totalVotes="15759">
+      <VoteType name="Mail In Absentee" votes="277">
+        <Precinct name="Troy City 1" votes="23" />
+        <Precinct name="Troy City 2" votes="10" />
+        <Precinct name="Troy City 3" votes="13" />
+        <Precinct name="Troy Rural" votes="30" />
+        <Precinct name="Birkhead" votes="29" />
+        <Precinct name="Moscow Mills City" votes="11" />
+        <Precinct name="Moscow Mills Rural" votes="42" />
+        <Precinct name="Zoar" votes="16" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="17" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="8" />
+        <Precinct name="Old Monroe" votes="5" />
+        <Precinct name="Winfield" votes="37" />
+        <Precinct name="Brussels" votes="7" />
+        <Precinct name="Briscoe" votes="9" />
+        <Precinct name="Whiteside" votes="5" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2615">
+        <Precinct name="Troy City 1" votes="256" />
+        <Precinct name="Troy City 2" votes="232" />
+        <Precinct name="Troy City 3" votes="297" />
+        <Precinct name="Troy Rural" votes="188" />
+        <Precinct name="Birkhead" votes="198" />
+        <Precinct name="Moscow Mills City" votes="96" />
+        <Precinct name="Moscow Mills Rural" votes="544" />
+        <Precinct name="Zoar" votes="109" />
+        <Precinct name="Hawk Point" votes="105" />
+        <Precinct name="Elsberry" votes="67" />
+        <Precinct name="New Hope" votes="21" />
+        <Precinct name="Millwood" votes="47" />
+        <Precinct name="Old Monroe" votes="79" />
+        <Precinct name="Winfield" votes="180" />
+        <Precinct name="Brussels" votes="99" />
+        <Precinct name="Briscoe" votes="78" />
+        <Precinct name="Whiteside" votes="19" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12867">
+        <Precinct name="Troy City 1" votes="588" />
+        <Precinct name="Troy City 2" votes="584" />
+        <Precinct name="Troy City 3" votes="750" />
+        <Precinct name="Troy Rural" votes="695" />
+        <Precinct name="Birkhead" votes="1121" />
+        <Precinct name="Moscow Mills City" votes="609" />
+        <Precinct name="Moscow Mills Rural" votes="1717" />
+        <Precinct name="Zoar" votes="446" />
+        <Precinct name="Hawk Point" votes="762" />
+        <Precinct name="Elsberry" votes="746" />
+        <Precinct name="New Hope" votes="420" />
+        <Precinct name="Millwood" votes="482" />
+        <Precinct name="Old Monroe" votes="917" />
+        <Precinct name="Winfield" votes="1510" />
+        <Precinct name="Brussels" votes="714" />
+        <Precinct name="Briscoe" votes="534" />
+        <Precinct name="Whiteside" votes="272" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="14" text="FOR CLERK OF THE CIRCUIT COURT" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4516">
+      <Precinct name="Troy City 1" votes="348" />
+      <Precinct name="Troy City 2" votes="271" />
+      <Precinct name="Troy City 3" votes="343" />
+      <Precinct name="Troy Rural" votes="266" />
+      <Precinct name="Birkhead" votes="413" />
+      <Precinct name="Moscow Mills City" votes="222" />
+      <Precinct name="Moscow Mills Rural" votes="702" />
+      <Precinct name="Zoar" votes="151" />
+      <Precinct name="Hawk Point" votes="208" />
+      <Precinct name="Elsberry" votes="223" />
+      <Precinct name="New Hope" votes="115" />
+      <Precinct name="Millwood" votes="101" />
+      <Precinct name="Old Monroe" votes="209" />
+      <Precinct name="Winfield" votes="457" />
+      <Precinct name="Brussels" votes="253" />
+      <Precinct name="Briscoe" votes="175" />
+      <Precinct name="Whiteside" votes="59" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="1">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="0" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="KATHY KRIEG HALL" party="REP" totalVotes="15718">
+      <VoteType name="Mail In Absentee" votes="261">
+        <Precinct name="Troy City 1" votes="23" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="13" />
+        <Precinct name="Troy Rural" votes="28" />
+        <Precinct name="Birkhead" votes="27" />
+        <Precinct name="Moscow Mills City" votes="11" />
+        <Precinct name="Moscow Mills Rural" votes="39" />
+        <Precinct name="Zoar" votes="14" />
+        <Precinct name="Hawk Point" votes="10" />
+        <Precinct name="Elsberry" votes="17" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="6" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="35" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="5" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2608">
+        <Precinct name="Troy City 1" votes="252" />
+        <Precinct name="Troy City 2" votes="231" />
+        <Precinct name="Troy City 3" votes="295" />
+        <Precinct name="Troy Rural" votes="189" />
+        <Precinct name="Birkhead" votes="195" />
+        <Precinct name="Moscow Mills City" votes="92" />
+        <Precinct name="Moscow Mills Rural" votes="545" />
+        <Precinct name="Zoar" votes="108" />
+        <Precinct name="Hawk Point" votes="108" />
+        <Precinct name="Elsberry" votes="65" />
+        <Precinct name="New Hope" votes="23" />
+        <Precinct name="Millwood" votes="50" />
+        <Precinct name="Old Monroe" votes="78" />
+        <Precinct name="Winfield" votes="177" />
+        <Precinct name="Brussels" votes="103" />
+        <Precinct name="Briscoe" votes="78" />
+        <Precinct name="Whiteside" votes="19" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12849">
+        <Precinct name="Troy City 1" votes="587" />
+        <Precinct name="Troy City 2" votes="587" />
+        <Precinct name="Troy City 3" votes="748" />
+        <Precinct name="Troy Rural" votes="693" />
+        <Precinct name="Birkhead" votes="1121" />
+        <Precinct name="Moscow Mills City" votes="608" />
+        <Precinct name="Moscow Mills Rural" votes="1705" />
+        <Precinct name="Zoar" votes="447" />
+        <Precinct name="Hawk Point" votes="769" />
+        <Precinct name="Elsberry" votes="749" />
+        <Precinct name="New Hope" votes="421" />
+        <Precinct name="Millwood" votes="485" />
+        <Precinct name="Old Monroe" votes="904" />
+        <Precinct name="Winfield" votes="1509" />
+        <Precinct name="Brussels" votes="709" />
+        <Precinct name="Briscoe" votes="537" />
+        <Precinct name="Whiteside" votes="270" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="16" text="FOR PROSECUTING ATTORNEY" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4513">
+      <Precinct name="Troy City 1" votes="349" />
+      <Precinct name="Troy City 2" votes="275" />
+      <Precinct name="Troy City 3" votes="336" />
+      <Precinct name="Troy Rural" votes="283" />
+      <Precinct name="Birkhead" votes="398" />
+      <Precinct name="Moscow Mills City" votes="223" />
+      <Precinct name="Moscow Mills Rural" votes="683" />
+      <Precinct name="Zoar" votes="151" />
+      <Precinct name="Hawk Point" votes="219" />
+      <Precinct name="Elsberry" votes="223" />
+      <Precinct name="New Hope" votes="126" />
+      <Precinct name="Millwood" votes="108" />
+      <Precinct name="Old Monroe" votes="209" />
+      <Precinct name="Winfield" votes="455" />
+      <Precinct name="Brussels" votes="248" />
+      <Precinct name="Briscoe" votes="171" />
+      <Precinct name="Whiteside" votes="56" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="4">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="1" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="1" />
+      <Precinct name="Moscow Mills Rural" votes="1" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="MIKE WOOD" party="REP" totalVotes="15693">
+      <VoteType name="Mail In Absentee" votes="259">
+        <Precinct name="Troy City 1" votes="22" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="14" />
+        <Precinct name="Troy Rural" votes="27" />
+        <Precinct name="Birkhead" votes="29" />
+        <Precinct name="Moscow Mills City" votes="10" />
+        <Precinct name="Moscow Mills Rural" votes="39" />
+        <Precinct name="Zoar" votes="14" />
+        <Precinct name="Hawk Point" votes="9" />
+        <Precinct name="Elsberry" votes="16" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="7" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="36" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="5" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2599">
+        <Precinct name="Troy City 1" votes="247" />
+        <Precinct name="Troy City 2" votes="232" />
+        <Precinct name="Troy City 3" votes="295" />
+        <Precinct name="Troy Rural" votes="182" />
+        <Precinct name="Birkhead" votes="204" />
+        <Precinct name="Moscow Mills City" votes="90" />
+        <Precinct name="Moscow Mills Rural" votes="551" />
+        <Precinct name="Zoar" votes="110" />
+        <Precinct name="Hawk Point" votes="101" />
+        <Precinct name="Elsberry" votes="65" />
+        <Precinct name="New Hope" votes="22" />
+        <Precinct name="Millwood" votes="47" />
+        <Precinct name="Old Monroe" votes="77" />
+        <Precinct name="Winfield" votes="177" />
+        <Precinct name="Brussels" votes="99" />
+        <Precinct name="Briscoe" votes="80" />
+        <Precinct name="Whiteside" votes="20" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12835">
+        <Precinct name="Troy City 1" votes="592" />
+        <Precinct name="Troy City 2" votes="581" />
+        <Precinct name="Troy City 3" votes="749" />
+        <Precinct name="Troy Rural" votes="682" />
+        <Precinct name="Birkhead" votes="1122" />
+        <Precinct name="Moscow Mills City" votes="609" />
+        <Precinct name="Moscow Mills Rural" votes="1715" />
+        <Precinct name="Zoar" votes="445" />
+        <Precinct name="Hawk Point" votes="768" />
+        <Precinct name="Elsberry" votes="747" />
+        <Precinct name="New Hope" votes="410" />
+        <Precinct name="Millwood" votes="476" />
+        <Precinct name="Old Monroe" votes="907" />
+        <Precinct name="Winfield" votes="1505" />
+        <Precinct name="Brussels" votes="716" />
+        <Precinct name="Briscoe" votes="539" />
+        <Precinct name="Whiteside" votes="272" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="20" text="FOR COUNTY AUDITOR" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4671">
+      <Precinct name="Troy City 1" votes="356" />
+      <Precinct name="Troy City 2" votes="289" />
+      <Precinct name="Troy City 3" votes="352" />
+      <Precinct name="Troy Rural" votes="286" />
+      <Precinct name="Birkhead" votes="430" />
+      <Precinct name="Moscow Mills City" votes="230" />
+      <Precinct name="Moscow Mills Rural" votes="709" />
+      <Precinct name="Zoar" votes="152" />
+      <Precinct name="Hawk Point" votes="224" />
+      <Precinct name="Elsberry" votes="229" />
+      <Precinct name="New Hope" votes="116" />
+      <Precinct name="Millwood" votes="108" />
+      <Precinct name="Old Monroe" votes="213" />
+      <Precinct name="Winfield" votes="475" />
+      <Precinct name="Brussels" votes="255" />
+      <Precinct name="Briscoe" votes="185" />
+      <Precinct name="Whiteside" votes="62" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="2">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="1" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="0" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="BRENDA LUCK SCHULTE" party="REP" totalVotes="15571">
+      <VoteType name="Mail In Absentee" votes="254">
+        <Precinct name="Troy City 1" votes="22" />
+        <Precinct name="Troy City 2" votes="7" />
+        <Precinct name="Troy City 3" votes="13" />
+        <Precinct name="Troy Rural" votes="29" />
+        <Precinct name="Birkhead" votes="25" />
+        <Precinct name="Moscow Mills City" votes="11" />
+        <Precinct name="Moscow Mills Rural" votes="35" />
+        <Precinct name="Zoar" votes="14" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="17" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="7" />
+        <Precinct name="Old Monroe" votes="5" />
+        <Precinct name="Winfield" votes="36" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="9" />
+        <Precinct name="Whiteside" votes="3" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2568">
+        <Precinct name="Troy City 1" votes="248" />
+        <Precinct name="Troy City 2" votes="229" />
+        <Precinct name="Troy City 3" votes="286" />
+        <Precinct name="Troy Rural" votes="174" />
+        <Precinct name="Birkhead" votes="196" />
+        <Precinct name="Moscow Mills City" votes="91" />
+        <Precinct name="Moscow Mills Rural" votes="543" />
+        <Precinct name="Zoar" votes="109" />
+        <Precinct name="Hawk Point" votes="105" />
+        <Precinct name="Elsberry" votes="67" />
+        <Precinct name="New Hope" votes="22" />
+        <Precinct name="Millwood" votes="46" />
+        <Precinct name="Old Monroe" votes="80" />
+        <Precinct name="Winfield" votes="178" />
+        <Precinct name="Brussels" votes="101" />
+        <Precinct name="Briscoe" votes="75" />
+        <Precinct name="Whiteside" votes="18" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12749">
+        <Precinct name="Troy City 1" votes="585" />
+        <Precinct name="Troy City 2" votes="578" />
+        <Precinct name="Troy City 3" votes="748" />
+        <Precinct name="Troy Rural" votes="690" />
+        <Precinct name="Birkhead" votes="1109" />
+        <Precinct name="Moscow Mills City" votes="603" />
+        <Precinct name="Moscow Mills Rural" votes="1706" />
+        <Precinct name="Zoar" votes="447" />
+        <Precinct name="Hawk Point" votes="758" />
+        <Precinct name="Elsberry" votes="739" />
+        <Precinct name="New Hope" votes="419" />
+        <Precinct name="Millwood" votes="477" />
+        <Precinct name="Old Monroe" votes="903" />
+        <Precinct name="Winfield" votes="1484" />
+        <Precinct name="Brussels" votes="708" />
+        <Precinct name="Briscoe" votes="524" />
+        <Precinct name="Whiteside" votes="271" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="13" text="FOR COLLECTOR OF REVENUE" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4074">
+      <Precinct name="Troy City 1" votes="293" />
+      <Precinct name="Troy City 2" votes="261" />
+      <Precinct name="Troy City 3" votes="308" />
+      <Precinct name="Troy Rural" votes="238" />
+      <Precinct name="Birkhead" votes="376" />
+      <Precinct name="Moscow Mills City" votes="212" />
+      <Precinct name="Moscow Mills Rural" votes="620" />
+      <Precinct name="Zoar" votes="141" />
+      <Precinct name="Hawk Point" votes="176" />
+      <Precinct name="Elsberry" votes="200" />
+      <Precinct name="New Hope" votes="102" />
+      <Precinct name="Millwood" votes="70" />
+      <Precinct name="Old Monroe" votes="205" />
+      <Precinct name="Winfield" votes="439" />
+      <Precinct name="Brussels" votes="227" />
+      <Precinct name="Briscoe" votes="154" />
+      <Precinct name="Whiteside" votes="52" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="6">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="1" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="1" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="1" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="1" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="JESSICA ZUMWALT" party="REP" totalVotes="16198">
+      <VoteType name="Mail In Absentee" votes="284">
+        <Precinct name="Troy City 1" votes="26" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="15" />
+        <Precinct name="Troy Rural" votes="30" />
+        <Precinct name="Birkhead" votes="29" />
+        <Precinct name="Moscow Mills City" votes="11" />
+        <Precinct name="Moscow Mills Rural" votes="43" />
+        <Precinct name="Zoar" votes="16" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="18" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="9" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="37" />
+        <Precinct name="Brussels" votes="7" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="5" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2734">
+        <Precinct name="Troy City 1" votes="272" />
+        <Precinct name="Troy City 2" votes="241" />
+        <Precinct name="Troy City 3" votes="313" />
+        <Precinct name="Troy Rural" votes="195" />
+        <Precinct name="Birkhead" votes="204" />
+        <Precinct name="Moscow Mills City" votes="92" />
+        <Precinct name="Moscow Mills Rural" votes="578" />
+        <Precinct name="Zoar" votes="110" />
+        <Precinct name="Hawk Point" votes="114" />
+        <Precinct name="Elsberry" votes="73" />
+        <Precinct name="New Hope" votes="23" />
+        <Precinct name="Millwood" votes="54" />
+        <Precinct name="Old Monroe" votes="79" />
+        <Precinct name="Winfield" votes="180" />
+        <Precinct name="Brussels" votes="107" />
+        <Precinct name="Briscoe" votes="81" />
+        <Precinct name="Whiteside" votes="18" />
+      </VoteType>
+      <VoteType name="Election Day" votes="13180">
+        <Precinct name="Troy City 1" votes="621" />
+        <Precinct name="Troy City 2" votes="594" />
+        <Precinct name="Troy City 3" votes="769" />
+        <Precinct name="Troy Rural" votes="718" />
+        <Precinct name="Birkhead" votes="1152" />
+        <Precinct name="Moscow Mills City" votes="619" />
+        <Precinct name="Moscow Mills Rural" votes="1755" />
+        <Precinct name="Zoar" votes="452" />
+        <Precinct name="Hawk Point" votes="799" />
+        <Precinct name="Elsberry" votes="762" />
+        <Precinct name="New Hope" votes="434" />
+        <Precinct name="Millwood" votes="508" />
+        <Precinct name="Old Monroe" votes="908" />
+        <Precinct name="Winfield" votes="1527" />
+        <Precinct name="Brussels" votes="730" />
+        <Precinct name="Briscoe" votes="553" />
+        <Precinct name="Whiteside" votes="279" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="17" text="FOR RECORDER OF DEEDS" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="4453">
+      <Precinct name="Troy City 1" votes="342" />
+      <Precinct name="Troy City 2" votes="274" />
+      <Precinct name="Troy City 3" votes="342" />
+      <Precinct name="Troy Rural" votes="263" />
+      <Precinct name="Birkhead" votes="412" />
+      <Precinct name="Moscow Mills City" votes="227" />
+      <Precinct name="Moscow Mills Rural" votes="691" />
+      <Precinct name="Zoar" votes="149" />
+      <Precinct name="Hawk Point" votes="212" />
+      <Precinct name="Elsberry" votes="209" />
+      <Precinct name="New Hope" votes="114" />
+      <Precinct name="Millwood" votes="90" />
+      <Precinct name="Old Monroe" votes="208" />
+      <Precinct name="Winfield" votes="460" />
+      <Precinct name="Brussels" votes="243" />
+      <Precinct name="Briscoe" votes="166" />
+      <Precinct name="Whiteside" votes="51" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="4">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="1" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="1" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="TRACY K. MARTIN" party="REP" totalVotes="15821">
+      <VoteType name="Mail In Absentee" votes="262">
+        <Precinct name="Troy City 1" votes="23" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="13" />
+        <Precinct name="Troy Rural" votes="29" />
+        <Precinct name="Birkhead" votes="28" />
+        <Precinct name="Moscow Mills City" votes="11" />
+        <Precinct name="Moscow Mills Rural" votes="36" />
+        <Precinct name="Zoar" votes="15" />
+        <Precinct name="Hawk Point" votes="10" />
+        <Precinct name="Elsberry" votes="17" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="7" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="36" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="7" />
+        <Precinct name="Whiteside" votes="5" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2618">
+        <Precinct name="Troy City 1" votes="252" />
+        <Precinct name="Troy City 2" votes="233" />
+        <Precinct name="Troy City 3" votes="295" />
+        <Precinct name="Troy Rural" votes="182" />
+        <Precinct name="Birkhead" votes="196" />
+        <Precinct name="Moscow Mills City" votes="92" />
+        <Precinct name="Moscow Mills Rural" votes="551" />
+        <Precinct name="Zoar" votes="107" />
+        <Precinct name="Hawk Point" votes="110" />
+        <Precinct name="Elsberry" votes="69" />
+        <Precinct name="New Hope" votes="22" />
+        <Precinct name="Millwood" votes="49" />
+        <Precinct name="Old Monroe" votes="78" />
+        <Precinct name="Winfield" votes="179" />
+        <Precinct name="Brussels" votes="104" />
+        <Precinct name="Briscoe" votes="80" />
+        <Precinct name="Whiteside" votes="19" />
+      </VoteType>
+      <VoteType name="Election Day" votes="12941">
+        <Precinct name="Troy City 1" votes="599" />
+        <Precinct name="Troy City 2" votes="588" />
+        <Precinct name="Troy City 3" votes="751" />
+        <Precinct name="Troy Rural" votes="707" />
+        <Precinct name="Birkhead" votes="1127" />
+        <Precinct name="Moscow Mills City" votes="604" />
+        <Precinct name="Moscow Mills Rural" votes="1719" />
+        <Precinct name="Zoar" votes="450" />
+        <Precinct name="Hawk Point" votes="768" />
+        <Precinct name="Elsberry" votes="759" />
+        <Precinct name="New Hope" votes="422" />
+        <Precinct name="Millwood" votes="495" />
+        <Precinct name="Old Monroe" votes="908" />
+        <Precinct name="Winfield" votes="1503" />
+        <Precinct name="Brussels" votes="719" />
+        <Precinct name="Briscoe" votes="544" />
+        <Precinct name="Whiteside" votes="278" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="18" text="FOR MISSOURI SUPREME COURT JUDGE, PAUL C. WILSON" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="2950">
+      <Precinct name="Troy City 1" votes="185" />
+      <Precinct name="Troy City 2" votes="153" />
+      <Precinct name="Troy City 3" votes="225" />
+      <Precinct name="Troy Rural" votes="176" />
+      <Precinct name="Birkhead" votes="275" />
+      <Precinct name="Moscow Mills City" votes="142" />
+      <Precinct name="Moscow Mills Rural" votes="472" />
+      <Precinct name="Zoar" votes="95" />
+      <Precinct name="Hawk Point" votes="144" />
+      <Precinct name="Elsberry" votes="156" />
+      <Precinct name="New Hope" votes="77" />
+      <Precinct name="Millwood" votes="74" />
+      <Precinct name="Old Monroe" votes="155" />
+      <Precinct name="Winfield" votes="306" />
+      <Precinct name="Brussels" votes="162" />
+      <Precinct name="Briscoe" votes="100" />
+      <Precinct name="Whiteside" votes="53" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="12">
+      <Precinct name="Troy City 1" votes="2" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="2" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="3" />
+      <Precinct name="Elsberry" votes="2" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="2" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="10273">
+      <VoteType name="Mail In Absentee" votes="231">
+        <Precinct name="Troy City 1" votes="25" />
+        <Precinct name="Troy City 2" votes="12" />
+        <Precinct name="Troy City 3" votes="15" />
+        <Precinct name="Troy Rural" votes="21" />
+        <Precinct name="Birkhead" votes="24" />
+        <Precinct name="Moscow Mills City" votes="13" />
+        <Precinct name="Moscow Mills Rural" votes="33" />
+        <Precinct name="Zoar" votes="5" />
+        <Precinct name="Hawk Point" votes="13" />
+        <Precinct name="Elsberry" votes="13" />
+        <Precinct name="New Hope" votes="4" />
+        <Precinct name="Millwood" votes="8" />
+        <Precinct name="Old Monroe" votes="2" />
+        <Precinct name="Winfield" votes="28" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="9" />
+        <Precinct name="Whiteside" votes="4" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1925">
+        <Precinct name="Troy City 1" votes="212" />
+        <Precinct name="Troy City 2" votes="183" />
+        <Precinct name="Troy City 3" votes="230" />
+        <Precinct name="Troy Rural" votes="125" />
+        <Precinct name="Birkhead" votes="139" />
+        <Precinct name="Moscow Mills City" votes="69" />
+        <Precinct name="Moscow Mills Rural" votes="362" />
+        <Precinct name="Zoar" votes="81" />
+        <Precinct name="Hawk Point" votes="72" />
+        <Precinct name="Elsberry" votes="53" />
+        <Precinct name="New Hope" votes="20" />
+        <Precinct name="Millwood" votes="32" />
+        <Precinct name="Old Monroe" votes="53" />
+        <Precinct name="Winfield" votes="126" />
+        <Precinct name="Brussels" votes="91" />
+        <Precinct name="Briscoe" votes="65" />
+        <Precinct name="Whiteside" votes="12" />
+      </VoteType>
+      <VoteType name="Election Day" votes="8117">
+        <Precinct name="Troy City 1" votes="384" />
+        <Precinct name="Troy City 2" votes="397" />
+        <Precinct name="Troy City 3" votes="509" />
+        <Precinct name="Troy Rural" votes="416" />
+        <Precinct name="Birkhead" votes="719" />
+        <Precinct name="Moscow Mills City" votes="385" />
+        <Precinct name="Moscow Mills Rural" votes="1079" />
+        <Precinct name="Zoar" votes="268" />
+        <Precinct name="Hawk Point" votes="480" />
+        <Precinct name="Elsberry" votes="508" />
+        <Precinct name="New Hope" votes="251" />
+        <Precinct name="Millwood" votes="288" />
+        <Precinct name="Old Monroe" votes="581" />
+        <Precinct name="Winfield" votes="926" />
+        <Precinct name="Brussels" votes="453" />
+        <Precinct name="Briscoe" votes="318" />
+        <Precinct name="Whiteside" votes="155" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="7298">
+      <VoteType name="Mail In Absentee" votes="112">
+        <Precinct name="Troy City 1" votes="13" />
+        <Precinct name="Troy City 2" votes="1" />
+        <Precinct name="Troy City 3" votes="4" />
+        <Precinct name="Troy Rural" votes="16" />
+        <Precinct name="Birkhead" votes="12" />
+        <Precinct name="Moscow Mills City" votes="3" />
+        <Precinct name="Moscow Mills Rural" votes="20" />
+        <Precinct name="Zoar" votes="9" />
+        <Precinct name="Hawk Point" votes="5" />
+        <Precinct name="Elsberry" votes="4" />
+        <Precinct name="New Hope" votes="1" />
+        <Precinct name="Millwood" votes="4" />
+        <Precinct name="Old Monroe" votes="4" />
+        <Precinct name="Winfield" votes="9" />
+        <Precinct name="Brussels" votes="4" />
+        <Precinct name="Briscoe" votes="3" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1392">
+        <Precinct name="Troy City 1" votes="121" />
+        <Precinct name="Troy City 2" votes="126" />
+        <Precinct name="Troy City 3" votes="141" />
+        <Precinct name="Troy Rural" votes="103" />
+        <Precinct name="Birkhead" votes="113" />
+        <Precinct name="Moscow Mills City" votes="53" />
+        <Precinct name="Moscow Mills Rural" votes="292" />
+        <Precinct name="Zoar" votes="66" />
+        <Precinct name="Hawk Point" votes="66" />
+        <Precinct name="Elsberry" votes="33" />
+        <Precinct name="New Hope" votes="17" />
+        <Precinct name="Millwood" votes="20" />
+        <Precinct name="Old Monroe" votes="32" />
+        <Precinct name="Winfield" votes="109" />
+        <Precinct name="Brussels" votes="46" />
+        <Precinct name="Briscoe" votes="44" />
+        <Precinct name="Whiteside" votes="10" />
+      </VoteType>
+      <VoteType name="Election Day" votes="5794">
+        <Precinct name="Troy City 1" votes="289" />
+        <Precinct name="Troy City 2" votes="251" />
+        <Precinct name="Troy City 3" votes="296" />
+        <Precinct name="Troy Rural" votes="343" />
+        <Precinct name="Birkhead" votes="507" />
+        <Precinct name="Moscow Mills City" votes="287" />
+        <Precinct name="Moscow Mills Rural" votes="775" />
+        <Precinct name="Zoar" votes="207" />
+        <Precinct name="Hawk Point" votes="329" />
+        <Precinct name="Elsberry" votes="293" />
+        <Precinct name="New Hope" votes="201" />
+        <Precinct name="Millwood" votes="219" />
+        <Precinct name="Old Monroe" votes="380" />
+        <Precinct name="Winfield" votes="703" />
+        <Precinct name="Brussels" votes="328" />
+        <Precinct name="Briscoe" votes="263" />
+        <Precinct name="Whiteside" votes="123" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="15" text="MISSOURI COURT OF APPEALS JUDGE, EASTERN DISTRICT – VIRIGINA W. LAY" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="3494">
+      <Precinct name="Troy City 1" votes="230" />
+      <Precinct name="Troy City 2" votes="177" />
+      <Precinct name="Troy City 3" votes="270" />
+      <Precinct name="Troy Rural" votes="211" />
+      <Precinct name="Birkhead" votes="299" />
+      <Precinct name="Moscow Mills City" votes="150" />
+      <Precinct name="Moscow Mills Rural" votes="540" />
+      <Precinct name="Zoar" votes="127" />
+      <Precinct name="Hawk Point" votes="178" />
+      <Precinct name="Elsberry" votes="176" />
+      <Precinct name="New Hope" votes="84" />
+      <Precinct name="Millwood" votes="86" />
+      <Precinct name="Old Monroe" votes="205" />
+      <Precinct name="Winfield" votes="389" />
+      <Precinct name="Brussels" votes="186" />
+      <Precinct name="Briscoe" votes="123" />
+      <Precinct name="Whiteside" votes="63" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="11">
+      <Precinct name="Troy City 1" votes="1" />
+      <Precinct name="Troy City 2" votes="1" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="3" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="3" />
+      <Precinct name="Zoar" votes="1" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="2" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="11458">
+      <VoteType name="Mail In Absentee" votes="225">
+        <Precinct name="Troy City 1" votes="23" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="12" />
+        <Precinct name="Troy Rural" votes="23" />
+        <Precinct name="Birkhead" votes="28" />
+        <Precinct name="Moscow Mills City" votes="10" />
+        <Precinct name="Moscow Mills Rural" votes="35" />
+        <Precinct name="Zoar" votes="5" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="15" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="6" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="27" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="5" />
+        <Precinct name="Whiteside" votes="3" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2058">
+        <Precinct name="Troy City 1" votes="216" />
+        <Precinct name="Troy City 2" votes="187" />
+        <Precinct name="Troy City 3" votes="229" />
+        <Precinct name="Troy Rural" votes="130" />
+        <Precinct name="Birkhead" votes="153" />
+        <Precinct name="Moscow Mills City" votes="81" />
+        <Precinct name="Moscow Mills Rural" votes="417" />
+        <Precinct name="Zoar" votes="96" />
+        <Precinct name="Hawk Point" votes="78" />
+        <Precinct name="Elsberry" votes="57" />
+        <Precinct name="New Hope" votes="19" />
+        <Precinct name="Millwood" votes="30" />
+        <Precinct name="Old Monroe" votes="56" />
+        <Precinct name="Winfield" votes="142" />
+        <Precinct name="Brussels" votes="85" />
+        <Precinct name="Briscoe" votes="73" />
+        <Precinct name="Whiteside" votes="9" />
+      </VoteType>
+      <VoteType name="Election Day" votes="9175">
+        <Precinct name="Troy City 1" votes="419" />
+        <Precinct name="Troy City 2" votes="423" />
+        <Precinct name="Troy City 3" votes="537" />
+        <Precinct name="Troy Rural" votes="465" />
+        <Precinct name="Birkhead" votes="814" />
+        <Precinct name="Moscow Mills City" votes="436" />
+        <Precinct name="Moscow Mills Rural" votes="1219" />
+        <Precinct name="Zoar" votes="303" />
+        <Precinct name="Hawk Point" votes="544" />
+        <Precinct name="Elsberry" votes="564" />
+        <Precinct name="New Hope" votes="315" />
+        <Precinct name="Millwood" votes="359" />
+        <Precinct name="Old Monroe" votes="659" />
+        <Precinct name="Winfield" votes="1067" />
+        <Precinct name="Brussels" votes="504" />
+        <Precinct name="Briscoe" votes="376" />
+        <Precinct name="Whiteside" votes="171" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="5570">
+      <VoteType name="Mail In Absentee" votes="114">
+        <Precinct name="Troy City 1" votes="13" />
+        <Precinct name="Troy City 2" votes="2" />
+        <Precinct name="Troy City 3" votes="7" />
+        <Precinct name="Troy Rural" votes="13" />
+        <Precinct name="Birkhead" votes="11" />
+        <Precinct name="Moscow Mills City" votes="7" />
+        <Precinct name="Moscow Mills Rural" votes="18" />
+        <Precinct name="Zoar" votes="7" />
+        <Precinct name="Hawk Point" votes="7" />
+        <Precinct name="Elsberry" votes="3" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="6" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="10" />
+        <Precinct name="Brussels" votes="4" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1084">
+        <Precinct name="Troy City 1" votes="99" />
+        <Precinct name="Troy City 2" votes="107" />
+        <Precinct name="Troy City 3" votes="117" />
+        <Precinct name="Troy Rural" votes="92" />
+        <Precinct name="Birkhead" votes="90" />
+        <Precinct name="Moscow Mills City" votes="39" />
+        <Precinct name="Moscow Mills Rural" votes="210" />
+        <Precinct name="Zoar" votes="44" />
+        <Precinct name="Hawk Point" votes="52" />
+        <Precinct name="Elsberry" votes="25" />
+        <Precinct name="New Hope" votes="14" />
+        <Precinct name="Millwood" votes="19" />
+        <Precinct name="Old Monroe" votes="21" />
+        <Precinct name="Winfield" votes="77" />
+        <Precinct name="Brussels" votes="39" />
+        <Precinct name="Briscoe" votes="28" />
+        <Precinct name="Whiteside" votes="11" />
+      </VoteType>
+      <VoteType name="Election Day" votes="4372">
+        <Precinct name="Troy City 1" votes="230" />
+        <Precinct name="Troy City 2" votes="217" />
+        <Precinct name="Troy City 3" votes="248" />
+        <Precinct name="Troy Rural" votes="263" />
+        <Precinct name="Birkhead" votes="395" />
+        <Precinct name="Moscow Mills City" votes="229" />
+        <Precinct name="Moscow Mills Rural" votes="593" />
+        <Precinct name="Zoar" votes="148" />
+        <Precinct name="Hawk Point" votes="242" />
+        <Precinct name="Elsberry" votes="222" />
+        <Precinct name="New Hope" votes="134" />
+        <Precinct name="Millwood" votes="139" />
+        <Precinct name="Old Monroe" votes="260" />
+        <Precinct name="Winfield" votes="495" />
+        <Precinct name="Brussels" votes="266" />
+        <Precinct name="Briscoe" votes="191" />
+        <Precinct name="Whiteside" votes="100" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="4" text="MISSOURI COURT OF APPEALS JUDGE, EASTERN DISTRICT – REBECA NAVARRO-MCKELVEY" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="3582">
+      <Precinct name="Troy City 1" votes="242" />
+      <Precinct name="Troy City 2" votes="177" />
+      <Precinct name="Troy City 3" votes="283" />
+      <Precinct name="Troy Rural" votes="214" />
+      <Precinct name="Birkhead" votes="311" />
+      <Precinct name="Moscow Mills City" votes="162" />
+      <Precinct name="Moscow Mills Rural" votes="549" />
+      <Precinct name="Zoar" votes="127" />
+      <Precinct name="Hawk Point" votes="184" />
+      <Precinct name="Elsberry" votes="179" />
+      <Precinct name="New Hope" votes="86" />
+      <Precinct name="Millwood" votes="89" />
+      <Precinct name="Old Monroe" votes="208" />
+      <Precinct name="Winfield" votes="390" />
+      <Precinct name="Brussels" votes="188" />
+      <Precinct name="Briscoe" votes="127" />
+      <Precinct name="Whiteside" votes="66" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="6">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="3" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="1" />
+      <Precinct name="Elsberry" votes="1" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="0" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="11471">
+      <VoteType name="Mail In Absentee" votes="238">
+        <Precinct name="Troy City 1" votes="24" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="13" />
+        <Precinct name="Troy Rural" votes="26" />
+        <Precinct name="Birkhead" votes="29" />
+        <Precinct name="Moscow Mills City" votes="13" />
+        <Precinct name="Moscow Mills Rural" votes="32" />
+        <Precinct name="Zoar" votes="5" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="15" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="6" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="32" />
+        <Precinct name="Brussels" votes="3" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="3" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2043">
+        <Precinct name="Troy City 1" votes="213" />
+        <Precinct name="Troy City 2" votes="192" />
+        <Precinct name="Troy City 3" votes="227" />
+        <Precinct name="Troy Rural" votes="133" />
+        <Precinct name="Birkhead" votes="154" />
+        <Precinct name="Moscow Mills City" votes="83" />
+        <Precinct name="Moscow Mills Rural" votes="411" />
+        <Precinct name="Zoar" votes="92" />
+        <Precinct name="Hawk Point" votes="81" />
+        <Precinct name="Elsberry" votes="60" />
+        <Precinct name="New Hope" votes="18" />
+        <Precinct name="Millwood" votes="32" />
+        <Precinct name="Old Monroe" votes="55" />
+        <Precinct name="Winfield" votes="133" />
+        <Precinct name="Brussels" votes="82" />
+        <Precinct name="Briscoe" votes="67" />
+        <Precinct name="Whiteside" votes="10" />
+      </VoteType>
+      <VoteType name="Election Day" votes="9190">
+        <Precinct name="Troy City 1" votes="422" />
+        <Precinct name="Troy City 2" votes="432" />
+        <Precinct name="Troy City 3" votes="546" />
+        <Precinct name="Troy Rural" votes="460" />
+        <Precinct name="Birkhead" votes="813" />
+        <Precinct name="Moscow Mills City" votes="433" />
+        <Precinct name="Moscow Mills Rural" votes="1217" />
+        <Precinct name="Zoar" votes="297" />
+        <Precinct name="Hawk Point" votes="533" />
+        <Precinct name="Elsberry" votes="572" />
+        <Precinct name="New Hope" votes="323" />
+        <Precinct name="Millwood" votes="341" />
+        <Precinct name="Old Monroe" votes="665" />
+        <Precinct name="Winfield" votes="1084" />
+        <Precinct name="Brussels" votes="504" />
+        <Precinct name="Briscoe" votes="378" />
+        <Precinct name="Whiteside" votes="170" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="5474">
+      <VoteType name="Mail In Absentee" votes="100">
+        <Precinct name="Troy City 1" votes="12" />
+        <Precinct name="Troy City 2" votes="2" />
+        <Precinct name="Troy City 3" votes="6" />
+        <Precinct name="Troy Rural" votes="10" />
+        <Precinct name="Birkhead" votes="9" />
+        <Precinct name="Moscow Mills City" votes="4" />
+        <Precinct name="Moscow Mills Rural" votes="21" />
+        <Precinct name="Zoar" votes="7" />
+        <Precinct name="Hawk Point" votes="7" />
+        <Precinct name="Elsberry" votes="3" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="6" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="5" />
+        <Precinct name="Brussels" votes="3" />
+        <Precinct name="Briscoe" votes="5" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1070">
+        <Precinct name="Troy City 1" votes="98" />
+        <Precinct name="Troy City 2" votes="103" />
+        <Precinct name="Troy City 3" votes="117" />
+        <Precinct name="Troy Rural" votes="88" />
+        <Precinct name="Birkhead" votes="84" />
+        <Precinct name="Moscow Mills City" votes="37" />
+        <Precinct name="Moscow Mills Rural" votes="210" />
+        <Precinct name="Zoar" votes="47" />
+        <Precinct name="Hawk Point" votes="48" />
+        <Precinct name="Elsberry" votes="22" />
+        <Precinct name="New Hope" votes="15" />
+        <Precinct name="Millwood" votes="17" />
+        <Precinct name="Old Monroe" votes="22" />
+        <Precinct name="Winfield" votes="79" />
+        <Precinct name="Brussels" votes="42" />
+        <Precinct name="Briscoe" votes="31" />
+        <Precinct name="Whiteside" votes="10" />
+      </VoteType>
+      <VoteType name="Election Day" votes="4304">
+        <Precinct name="Troy City 1" votes="220" />
+        <Precinct name="Troy City 2" votes="208" />
+        <Precinct name="Troy City 3" votes="228" />
+        <Precinct name="Troy Rural" votes="269" />
+        <Precinct name="Birkhead" votes="389" />
+        <Precinct name="Moscow Mills City" votes="220" />
+        <Precinct name="Moscow Mills Rural" votes="592" />
+        <Precinct name="Zoar" votes="156" />
+        <Precinct name="Hawk Point" votes="247" />
+        <Precinct name="Elsberry" votes="210" />
+        <Precinct name="New Hope" votes="124" />
+        <Precinct name="Millwood" votes="154" />
+        <Precinct name="Old Monroe" votes="251" />
+        <Precinct name="Winfield" votes="486" />
+        <Precinct name="Brussels" votes="264" />
+        <Precinct name="Briscoe" votes="188" />
+        <Precinct name="Whiteside" votes="98" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="12" text="MISSOURI COURT OF APPEALS JUDGE, EASTERN DISTRICT – ANGELA TURNER QUIGLESS" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="3611">
+      <Precinct name="Troy City 1" votes="239" />
+      <Precinct name="Troy City 2" votes="176" />
+      <Precinct name="Troy City 3" votes="290" />
+      <Precinct name="Troy Rural" votes="219" />
+      <Precinct name="Birkhead" votes="315" />
+      <Precinct name="Moscow Mills City" votes="158" />
+      <Precinct name="Moscow Mills Rural" votes="555" />
+      <Precinct name="Zoar" votes="129" />
+      <Precinct name="Hawk Point" votes="186" />
+      <Precinct name="Elsberry" votes="177" />
+      <Precinct name="New Hope" votes="86" />
+      <Precinct name="Millwood" votes="89" />
+      <Precinct name="Old Monroe" votes="213" />
+      <Precinct name="Winfield" votes="399" />
+      <Precinct name="Brussels" votes="189" />
+      <Precinct name="Briscoe" votes="124" />
+      <Precinct name="Whiteside" votes="67" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="4">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="2" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="1" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="0" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="10391">
+      <VoteType name="Mail In Absentee" votes="237">
+        <Precinct name="Troy City 1" votes="26" />
+        <Precinct name="Troy City 2" votes="7" />
+        <Precinct name="Troy City 3" votes="12" />
+        <Precinct name="Troy Rural" votes="23" />
+        <Precinct name="Birkhead" votes="26" />
+        <Precinct name="Moscow Mills City" votes="15" />
+        <Precinct name="Moscow Mills Rural" votes="36" />
+        <Precinct name="Zoar" votes="5" />
+        <Precinct name="Hawk Point" votes="12" />
+        <Precinct name="Elsberry" votes="15" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="7" />
+        <Precinct name="Old Monroe" votes="5" />
+        <Precinct name="Winfield" votes="29" />
+        <Precinct name="Brussels" votes="3" />
+        <Precinct name="Briscoe" votes="8" />
+        <Precinct name="Whiteside" votes="3" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1858">
+        <Precinct name="Troy City 1" votes="207" />
+        <Precinct name="Troy City 2" votes="170" />
+        <Precinct name="Troy City 3" votes="206" />
+        <Precinct name="Troy Rural" votes="120" />
+        <Precinct name="Birkhead" votes="135" />
+        <Precinct name="Moscow Mills City" votes="83" />
+        <Precinct name="Moscow Mills Rural" votes="368" />
+        <Precinct name="Zoar" votes="81" />
+        <Precinct name="Hawk Point" votes="70" />
+        <Precinct name="Elsberry" votes="56" />
+        <Precinct name="New Hope" votes="15" />
+        <Precinct name="Millwood" votes="28" />
+        <Precinct name="Old Monroe" votes="44" />
+        <Precinct name="Winfield" votes="128" />
+        <Precinct name="Brussels" votes="83" />
+        <Precinct name="Briscoe" votes="56" />
+        <Precinct name="Whiteside" votes="8" />
+      </VoteType>
+      <VoteType name="Election Day" votes="8296">
+        <Precinct name="Troy City 1" votes="391" />
+        <Precinct name="Troy City 2" votes="402" />
+        <Precinct name="Troy City 3" votes="490" />
+        <Precinct name="Troy Rural" votes="414" />
+        <Precinct name="Birkhead" votes="751" />
+        <Precinct name="Moscow Mills City" votes="409" />
+        <Precinct name="Moscow Mills Rural" votes="1114" />
+        <Precinct name="Zoar" votes="275" />
+        <Precinct name="Hawk Point" votes="470" />
+        <Precinct name="Elsberry" votes="527" />
+        <Precinct name="New Hope" votes="270" />
+        <Precinct name="Millwood" votes="291" />
+        <Precinct name="Old Monroe" votes="585" />
+        <Precinct name="Winfield" votes="945" />
+        <Precinct name="Brussels" votes="467" />
+        <Precinct name="Briscoe" votes="343" />
+        <Precinct name="Whiteside" votes="152" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="6527">
+      <VoteType name="Mail In Absentee" votes="101">
+        <Precinct name="Troy City 1" votes="10" />
+        <Precinct name="Troy City 2" votes="4" />
+        <Precinct name="Troy City 3" votes="6" />
+        <Precinct name="Troy Rural" votes="13" />
+        <Precinct name="Birkhead" votes="11" />
+        <Precinct name="Moscow Mills City" votes="2" />
+        <Precinct name="Moscow Mills Rural" votes="17" />
+        <Precinct name="Zoar" votes="8" />
+        <Precinct name="Hawk Point" votes="6" />
+        <Precinct name="Elsberry" votes="3" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="5" />
+        <Precinct name="Old Monroe" votes="1" />
+        <Precinct name="Winfield" votes="8" />
+        <Precinct name="Brussels" votes="3" />
+        <Precinct name="Briscoe" votes="4" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1259">
+        <Precinct name="Troy City 1" votes="105" />
+        <Precinct name="Troy City 2" votes="123" />
+        <Precinct name="Troy City 3" votes="132" />
+        <Precinct name="Troy Rural" votes="101" />
+        <Precinct name="Birkhead" votes="105" />
+        <Precinct name="Moscow Mills City" votes="38" />
+        <Precinct name="Moscow Mills Rural" votes="256" />
+        <Precinct name="Zoar" votes="60" />
+        <Precinct name="Hawk Point" votes="61" />
+        <Precinct name="Elsberry" votes="26" />
+        <Precinct name="New Hope" votes="17" />
+        <Precinct name="Millwood" votes="21" />
+        <Precinct name="Old Monroe" votes="32" />
+        <Precinct name="Winfield" votes="87" />
+        <Precinct name="Brussels" votes="41" />
+        <Precinct name="Briscoe" votes="42" />
+        <Precinct name="Whiteside" votes="12" />
+      </VoteType>
+      <VoteType name="Election Day" votes="5167">
+        <Precinct name="Troy City 1" votes="253" />
+        <Precinct name="Troy City 2" votes="241" />
+        <Precinct name="Troy City 3" votes="284" />
+        <Precinct name="Troy Rural" votes="310" />
+        <Precinct name="Birkhead" votes="445" />
+        <Precinct name="Moscow Mills City" votes="247" />
+        <Precinct name="Moscow Mills Rural" votes="688" />
+        <Precinct name="Zoar" votes="173" />
+        <Precinct name="Hawk Point" votes="307" />
+        <Precinct name="Elsberry" votes="258" />
+        <Precinct name="New Hope" votes="178" />
+        <Precinct name="Millwood" votes="204" />
+        <Precinct name="Old Monroe" votes="327" />
+        <Precinct name="Winfield" votes="612" />
+        <Precinct name="Brussels" votes="300" />
+        <Precinct name="Briscoe" votes="225" />
+        <Precinct name="Whiteside" votes="115" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="7" text="MISSOURI CONSTITUTIONAL AMENDMENT NO. 3" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="208">
+      <Precinct name="Troy City 1" votes="22" />
+      <Precinct name="Troy City 2" votes="12" />
+      <Precinct name="Troy City 3" votes="10" />
+      <Precinct name="Troy Rural" votes="10" />
+      <Precinct name="Birkhead" votes="16" />
+      <Precinct name="Moscow Mills City" votes="15" />
+      <Precinct name="Moscow Mills Rural" votes="36" />
+      <Precinct name="Zoar" votes="5" />
+      <Precinct name="Hawk Point" votes="16" />
+      <Precinct name="Elsberry" votes="10" />
+      <Precinct name="New Hope" votes="5" />
+      <Precinct name="Millwood" votes="11" />
+      <Precinct name="Old Monroe" votes="9" />
+      <Precinct name="Winfield" votes="10" />
+      <Precinct name="Brussels" votes="10" />
+      <Precinct name="Briscoe" votes="6" />
+      <Precinct name="Whiteside" votes="5" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="20">
+      <Precinct name="Troy City 1" votes="4" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="1" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="2" />
+      <Precinct name="Moscow Mills Rural" votes="4" />
+      <Precinct name="Zoar" votes="1" />
+      <Precinct name="Hawk Point" votes="2" />
+      <Precinct name="Elsberry" votes="2" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="2" />
+      <Precinct name="Winfield" votes="1" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="1" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="11726">
+      <VoteType name="Mail In Absentee" votes="151">
+        <Precinct name="Troy City 1" votes="18" />
+        <Precinct name="Troy City 2" votes="6" />
+        <Precinct name="Troy City 3" votes="14" />
+        <Precinct name="Troy Rural" votes="15" />
+        <Precinct name="Birkhead" votes="15" />
+        <Precinct name="Moscow Mills City" votes="8" />
+        <Precinct name="Moscow Mills Rural" votes="21" />
+        <Precinct name="Zoar" votes="9" />
+        <Precinct name="Hawk Point" votes="4" />
+        <Precinct name="Elsberry" votes="8" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="2" />
+        <Precinct name="Old Monroe" votes="6" />
+        <Precinct name="Winfield" votes="16" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="4" />
+        <Precinct name="Whiteside" votes="3" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1979">
+        <Precinct name="Troy City 1" votes="198" />
+        <Precinct name="Troy City 2" votes="155" />
+        <Precinct name="Troy City 3" votes="208" />
+        <Precinct name="Troy Rural" votes="129" />
+        <Precinct name="Birkhead" votes="139" />
+        <Precinct name="Moscow Mills City" votes="67" />
+        <Precinct name="Moscow Mills Rural" votes="453" />
+        <Precinct name="Zoar" votes="81" />
+        <Precinct name="Hawk Point" votes="87" />
+        <Precinct name="Elsberry" votes="46" />
+        <Precinct name="New Hope" votes="25" />
+        <Precinct name="Millwood" votes="32" />
+        <Precinct name="Old Monroe" votes="62" />
+        <Precinct name="Winfield" votes="139" />
+        <Precinct name="Brussels" votes="72" />
+        <Precinct name="Briscoe" votes="66" />
+        <Precinct name="Whiteside" votes="20" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="9596">
+        <Precinct name="Troy City 1" votes="432" />
+        <Precinct name="Troy City 2" votes="374" />
+        <Precinct name="Troy City 3" votes="518" />
+        <Precinct name="Troy Rural" votes="563" />
+        <Precinct name="Birkhead" votes="806" />
+        <Precinct name="Moscow Mills City" votes="402" />
+        <Precinct name="Moscow Mills Rural" votes="1272" />
+        <Precinct name="Zoar" votes="345" />
+        <Precinct name="Hawk Point" votes="581" />
+        <Precinct name="Elsberry" votes="526" />
+        <Precinct name="New Hope" votes="315" />
+        <Precinct name="Millwood" votes="419" />
+        <Precinct name="Old Monroe" votes="700" />
+        <Precinct name="Winfield" votes="1171" />
+        <Precinct name="Brussels" votes="541" />
+        <Precinct name="Briscoe" votes="423" />
+        <Precinct name="Whiteside" votes="208" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="8579">
+      <VoteType name="Mail In Absentee" votes="250">
+        <Precinct name="Troy City 1" votes="24" />
+        <Precinct name="Troy City 2" votes="8" />
+        <Precinct name="Troy City 3" votes="13" />
+        <Precinct name="Troy Rural" votes="28" />
+        <Precinct name="Birkhead" votes="27" />
+        <Precinct name="Moscow Mills City" votes="12" />
+        <Precinct name="Moscow Mills Rural" votes="39" />
+        <Precinct name="Zoar" votes="11" />
+        <Precinct name="Hawk Point" votes="14" />
+        <Precinct name="Elsberry" votes="13" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="12" />
+        <Precinct name="Old Monroe" votes="0" />
+        <Precinct name="Winfield" votes="25" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="10" />
+        <Precinct name="Whiteside" votes="3" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2018">
+        <Precinct name="Troy City 1" votes="207" />
+        <Precinct name="Troy City 2" votes="212" />
+        <Precinct name="Troy City 3" votes="247" />
+        <Precinct name="Troy Rural" votes="147" />
+        <Precinct name="Birkhead" votes="174" />
+        <Precinct name="Moscow Mills City" votes="88" />
+        <Precinct name="Moscow Mills Rural" votes="335" />
+        <Precinct name="Zoar" votes="94" />
+        <Precinct name="Hawk Point" votes="75" />
+        <Precinct name="Elsberry" votes="55" />
+        <Precinct name="New Hope" votes="20" />
+        <Precinct name="Millwood" votes="33" />
+        <Precinct name="Old Monroe" votes="37" />
+        <Precinct name="Winfield" votes="145" />
+        <Precinct name="Brussels" votes="85" />
+        <Precinct name="Briscoe" votes="59" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="6311">
+        <Precinct name="Troy City 1" votes="326" />
+        <Precinct name="Troy City 2" votes="356" />
+        <Precinct name="Troy City 3" votes="409" />
+        <Precinct name="Troy Rural" votes="308" />
+        <Precinct name="Birkhead" votes="613" />
+        <Precinct name="Moscow Mills City" votes="358" />
+        <Precinct name="Moscow Mills Rural" votes="875" />
+        <Precinct name="Zoar" votes="185" />
+        <Precinct name="Hawk Point" votes="333" />
+        <Precinct name="Elsberry" votes="402" />
+        <Precinct name="New Hope" votes="201" />
+        <Precinct name="Millwood" votes="136" />
+        <Precinct name="Old Monroe" votes="391" />
+        <Precinct name="Winfield" votes="702" />
+        <Precinct name="Brussels" votes="370" />
+        <Precinct name="Briscoe" votes="233" />
+        <Precinct name="Whiteside" votes="113" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="25" text="MISSOURI CONSTITUTIONAL AMENDMENT NO. 6" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="418">
+      <Precinct name="Troy City 1" votes="27" />
+      <Precinct name="Troy City 2" votes="29" />
+      <Precinct name="Troy City 3" votes="27" />
+      <Precinct name="Troy Rural" votes="31" />
+      <Precinct name="Birkhead" votes="30" />
+      <Precinct name="Moscow Mills City" votes="20" />
+      <Precinct name="Moscow Mills Rural" votes="79" />
+      <Precinct name="Zoar" votes="15" />
+      <Precinct name="Hawk Point" votes="16" />
+      <Precinct name="Elsberry" votes="18" />
+      <Precinct name="New Hope" votes="8" />
+      <Precinct name="Millwood" votes="20" />
+      <Precinct name="Old Monroe" votes="19" />
+      <Precinct name="Winfield" votes="32" />
+      <Precinct name="Brussels" votes="25" />
+      <Precinct name="Briscoe" votes="16" />
+      <Precinct name="Whiteside" votes="6" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="11">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="2" />
+      <Precinct name="Moscow Mills City" votes="1" />
+      <Precinct name="Moscow Mills Rural" votes="3" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="1" />
+      <Precinct name="Elsberry" votes="1" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="1" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="2" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="9376">
+      <VoteType name="Mail In Absentee" votes="242">
+        <Precinct name="Troy City 1" votes="14" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="18" />
+        <Precinct name="Troy Rural" votes="27" />
+        <Precinct name="Birkhead" votes="31" />
+        <Precinct name="Moscow Mills City" votes="14" />
+        <Precinct name="Moscow Mills Rural" votes="40" />
+        <Precinct name="Zoar" votes="11" />
+        <Precinct name="Hawk Point" votes="12" />
+        <Precinct name="Elsberry" votes="11" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="1" />
+        <Precinct name="Winfield" votes="22" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="10" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2168">
+        <Precinct name="Troy City 1" votes="239" />
+        <Precinct name="Troy City 2" votes="221" />
+        <Precinct name="Troy City 3" votes="252" />
+        <Precinct name="Troy Rural" votes="141" />
+        <Precinct name="Birkhead" votes="178" />
+        <Precinct name="Moscow Mills City" votes="85" />
+        <Precinct name="Moscow Mills Rural" votes="396" />
+        <Precinct name="Zoar" votes="103" />
+        <Precinct name="Hawk Point" votes="89" />
+        <Precinct name="Elsberry" votes="57" />
+        <Precinct name="New Hope" votes="22" />
+        <Precinct name="Millwood" votes="31" />
+        <Precinct name="Old Monroe" votes="46" />
+        <Precinct name="Winfield" votes="133" />
+        <Precinct name="Brussels" votes="96" />
+        <Precinct name="Briscoe" votes="70" />
+        <Precinct name="Whiteside" votes="9" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="6966">
+        <Precinct name="Troy City 1" votes="374" />
+        <Precinct name="Troy City 2" votes="401" />
+        <Precinct name="Troy City 3" votes="474" />
+        <Precinct name="Troy Rural" votes="364" />
+        <Precinct name="Birkhead" votes="681" />
+        <Precinct name="Moscow Mills City" votes="383" />
+        <Precinct name="Moscow Mills Rural" votes="972" />
+        <Precinct name="Zoar" votes="222" />
+        <Precinct name="Hawk Point" votes="377" />
+        <Precinct name="Elsberry" votes="415" />
+        <Precinct name="New Hope" votes="214" />
+        <Precinct name="Millwood" votes="186" />
+        <Precinct name="Old Monroe" votes="398" />
+        <Precinct name="Winfield" votes="733" />
+        <Precinct name="Brussels" votes="400" />
+        <Precinct name="Briscoe" votes="253" />
+        <Precinct name="Whiteside" votes="119" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="10728">
+      <VoteType name="Mail In Absentee" votes="149">
+        <Precinct name="Troy City 1" votes="28" />
+        <Precinct name="Troy City 2" votes="5" />
+        <Precinct name="Troy City 3" votes="8" />
+        <Precinct name="Troy Rural" votes="15" />
+        <Precinct name="Birkhead" votes="10" />
+        <Precinct name="Moscow Mills City" votes="4" />
+        <Precinct name="Moscow Mills Rural" votes="20" />
+        <Precinct name="Zoar" votes="8" />
+        <Precinct name="Hawk Point" votes="6" />
+        <Precinct name="Elsberry" votes="10" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="4" />
+        <Precinct name="Old Monroe" votes="5" />
+        <Precinct name="Winfield" votes="17" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="2" />
+        <Precinct name="Whiteside" votes="1" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1779">
+        <Precinct name="Troy City 1" votes="169" />
+        <Precinct name="Troy City 2" votes="135" />
+        <Precinct name="Troy City 3" votes="193" />
+        <Precinct name="Troy Rural" votes="125" />
+        <Precinct name="Birkhead" votes="135" />
+        <Precinct name="Moscow Mills City" votes="71" />
+        <Precinct name="Moscow Mills Rural" votes="382" />
+        <Precinct name="Zoar" votes="70" />
+        <Precinct name="Hawk Point" votes="71" />
+        <Precinct name="Elsberry" votes="43" />
+        <Precinct name="New Hope" votes="21" />
+        <Precinct name="Millwood" votes="31" />
+        <Precinct name="Old Monroe" votes="55" />
+        <Precinct name="Winfield" votes="148" />
+        <Precinct name="Brussels" votes="60" />
+        <Precinct name="Briscoe" votes="54" />
+        <Precinct name="Whiteside" votes="16" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="8800">
+        <Precinct name="Troy City 1" votes="380" />
+        <Precinct name="Troy City 2" votes="323" />
+        <Precinct name="Troy City 3" votes="448" />
+        <Precinct name="Troy Rural" votes="497" />
+        <Precinct name="Birkhead" votes="723" />
+        <Precinct name="Moscow Mills City" votes="374" />
+        <Precinct name="Moscow Mills Rural" votes="1143" />
+        <Precinct name="Zoar" votes="302" />
+        <Precinct name="Hawk Point" votes="540" />
+        <Precinct name="Elsberry" votes="507" />
+        <Precinct name="New Hope" votes="301" />
+        <Precinct name="Millwood" votes="362" />
+        <Precinct name="Old Monroe" votes="683" />
+        <Precinct name="Winfield" votes="1122" />
+        <Precinct name="Brussels" votes="497" />
+        <Precinct name="Briscoe" votes="397" />
+        <Precinct name="Whiteside" votes="201" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="11" text="MISSOURI CONSTITUTIONAL AMENDMENT NO. 7" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="745">
+      <Precinct name="Troy City 1" votes="56" />
+      <Precinct name="Troy City 2" votes="40" />
+      <Precinct name="Troy City 3" votes="42" />
+      <Precinct name="Troy Rural" votes="46" />
+      <Precinct name="Birkhead" votes="65" />
+      <Precinct name="Moscow Mills City" votes="31" />
+      <Precinct name="Moscow Mills Rural" votes="113" />
+      <Precinct name="Zoar" votes="22" />
+      <Precinct name="Hawk Point" votes="28" />
+      <Precinct name="Elsberry" votes="38" />
+      <Precinct name="New Hope" votes="21" />
+      <Precinct name="Millwood" votes="23" />
+      <Precinct name="Old Monroe" votes="59" />
+      <Precinct name="Winfield" votes="94" />
+      <Precinct name="Brussels" votes="27" />
+      <Precinct name="Briscoe" votes="29" />
+      <Precinct name="Whiteside" votes="11" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="19">
+      <Precinct name="Troy City 1" votes="2" />
+      <Precinct name="Troy City 2" votes="1" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="1" />
+      <Precinct name="Birkhead" votes="3" />
+      <Precinct name="Moscow Mills City" votes="1" />
+      <Precinct name="Moscow Mills Rural" votes="4" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="1" />
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="1" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="2" />
+      <Precinct name="Winfield" votes="2" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="1" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="10053">
+      <VoteType name="Mail In Absentee" votes="168">
+        <Precinct name="Troy City 1" votes="10" />
+        <Precinct name="Troy City 2" votes="3" />
+        <Precinct name="Troy City 3" votes="12" />
+        <Precinct name="Troy Rural" votes="26" />
+        <Precinct name="Birkhead" votes="21" />
+        <Precinct name="Moscow Mills City" votes="7" />
+        <Precinct name="Moscow Mills Rural" votes="20" />
+        <Precinct name="Zoar" votes="12" />
+        <Precinct name="Hawk Point" votes="7" />
+        <Precinct name="Elsberry" votes="10" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="3" />
+        <Precinct name="Old Monroe" votes="4" />
+        <Precinct name="Winfield" votes="18" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="4" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1720">
+        <Precinct name="Troy City 1" votes="162" />
+        <Precinct name="Troy City 2" votes="138" />
+        <Precinct name="Troy City 3" votes="206" />
+        <Precinct name="Troy Rural" votes="105" />
+        <Precinct name="Birkhead" votes="123" />
+        <Precinct name="Moscow Mills City" votes="69" />
+        <Precinct name="Moscow Mills Rural" votes="369" />
+        <Precinct name="Zoar" votes="70" />
+        <Precinct name="Hawk Point" votes="80" />
+        <Precinct name="Elsberry" votes="45" />
+        <Precinct name="New Hope" votes="26" />
+        <Precinct name="Millwood" votes="30" />
+        <Precinct name="Old Monroe" votes="49" />
+        <Precinct name="Winfield" votes="114" />
+        <Precinct name="Brussels" votes="65" />
+        <Precinct name="Briscoe" votes="54" />
+        <Precinct name="Whiteside" votes="15" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="8165">
+        <Precinct name="Troy City 1" votes="364" />
+        <Precinct name="Troy City 2" votes="359" />
+        <Precinct name="Troy City 3" votes="484" />
+        <Precinct name="Troy Rural" votes="457" />
+        <Precinct name="Birkhead" votes="732" />
+        <Precinct name="Moscow Mills City" votes="367" />
+        <Precinct name="Moscow Mills Rural" votes="1069" />
+        <Precinct name="Zoar" votes="288" />
+        <Precinct name="Hawk Point" votes="489" />
+        <Precinct name="Elsberry" votes="435" />
+        <Precinct name="New Hope" votes="265" />
+        <Precinct name="Millwood" votes="311" />
+        <Precinct name="Old Monroe" votes="578" />
+        <Precinct name="Winfield" votes="978" />
+        <Precinct name="Brussels" votes="477" />
+        <Precinct name="Briscoe" votes="358" />
+        <Precinct name="Whiteside" votes="154" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="9716">
+      <VoteType name="Mail In Absentee" votes="227">
+        <Precinct name="Troy City 1" votes="30" />
+        <Precinct name="Troy City 2" votes="10" />
+        <Precinct name="Troy City 3" votes="14" />
+        <Precinct name="Troy Rural" votes="16" />
+        <Precinct name="Birkhead" votes="20" />
+        <Precinct name="Moscow Mills City" votes="13" />
+        <Precinct name="Moscow Mills Rural" votes="42" />
+        <Precinct name="Zoar" votes="9" />
+        <Precinct name="Hawk Point" votes="11" />
+        <Precinct name="Elsberry" votes="11" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="2" />
+        <Precinct name="Winfield" votes="22" />
+        <Precinct name="Brussels" votes="2" />
+        <Precinct name="Briscoe" votes="9" />
+        <Precinct name="Whiteside" votes="1" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2166">
+        <Precinct name="Troy City 1" votes="237" />
+        <Precinct name="Troy City 2" votes="213" />
+        <Precinct name="Troy City 3" votes="238" />
+        <Precinct name="Troy Rural" votes="163" />
+        <Precinct name="Birkhead" votes="179" />
+        <Precinct name="Moscow Mills City" votes="83" />
+        <Precinct name="Moscow Mills Rural" votes="399" />
+        <Precinct name="Zoar" votes="100" />
+        <Precinct name="Hawk Point" votes="79" />
+        <Precinct name="Elsberry" votes="56" />
+        <Precinct name="New Hope" votes="16" />
+        <Precinct name="Millwood" votes="32" />
+        <Precinct name="Old Monroe" votes="49" />
+        <Precinct name="Winfield" votes="155" />
+        <Precinct name="Brussels" votes="91" />
+        <Precinct name="Briscoe" votes="68" />
+        <Precinct name="Whiteside" votes="8" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="7323">
+        <Precinct name="Troy City 1" votes="370" />
+        <Precinct name="Troy City 2" votes="359" />
+        <Precinct name="Troy City 3" votes="424" />
+        <Precinct name="Troy Rural" votes="386" />
+        <Precinct name="Birkhead" votes="647" />
+        <Precinct name="Moscow Mills City" votes="381" />
+        <Precinct name="Moscow Mills Rural" votes="1019" />
+        <Precinct name="Zoar" votes="230" />
+        <Precinct name="Hawk Point" votes="417" />
+        <Precinct name="Elsberry" votes="467" />
+        <Precinct name="New Hope" votes="237" />
+        <Precinct name="Millwood" votes="236" />
+        <Precinct name="Old Monroe" votes="464" />
+        <Precinct name="Winfield" votes="826" />
+        <Precinct name="Brussels" votes="418" />
+        <Precinct name="Briscoe" votes="280" />
+        <Precinct name="Whiteside" votes="162" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="21" text="MISSOURI CONSTITUTIONAL AMENDMENT NO. 8" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="701">
+      <Precinct name="Troy City 1" votes="41" />
+      <Precinct name="Troy City 2" votes="31" />
+      <Precinct name="Troy City 3" votes="41" />
+      <Precinct name="Troy Rural" votes="44" />
+      <Precinct name="Birkhead" votes="64" />
+      <Precinct name="Moscow Mills City" votes="35" />
+      <Precinct name="Moscow Mills Rural" votes="104" />
+      <Precinct name="Zoar" votes="24" />
+      <Precinct name="Hawk Point" votes="27" />
+      <Precinct name="Elsberry" votes="37" />
+      <Precinct name="New Hope" votes="15" />
+      <Precinct name="Millwood" votes="19" />
+      <Precinct name="Old Monroe" votes="53" />
+      <Precinct name="Winfield" votes="90" />
+      <Precinct name="Brussels" votes="39" />
+      <Precinct name="Briscoe" votes="31" />
+      <Precinct name="Whiteside" votes="6" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="14">
+      <Precinct name="Troy City 1" votes="2" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="1" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="0" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="3" />
+      <Precinct name="Zoar" votes="0" />
+      <Precinct name="Hawk Point" votes="1" />
+      <Precinct name="Elsberry" votes="2" />
+      <Precinct name="New Hope" votes="1" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="1" />
+      <Precinct name="Winfield" votes="2" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="1" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="12718">
+      <VoteType name="Mail In Absentee" votes="223">
+        <Precinct name="Troy City 1" votes="20" />
+        <Precinct name="Troy City 2" votes="9" />
+        <Precinct name="Troy City 3" votes="18" />
+        <Precinct name="Troy Rural" votes="27" />
+        <Precinct name="Birkhead" votes="24" />
+        <Precinct name="Moscow Mills City" votes="9" />
+        <Precinct name="Moscow Mills Rural" votes="28" />
+        <Precinct name="Zoar" votes="15" />
+        <Precinct name="Hawk Point" votes="7" />
+        <Precinct name="Elsberry" votes="15" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="5" />
+        <Precinct name="Old Monroe" votes="4" />
+        <Precinct name="Winfield" votes="20" />
+        <Precinct name="Brussels" votes="6" />
+        <Precinct name="Briscoe" votes="6" />
+        <Precinct name="Whiteside" votes="5" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2277">
+        <Precinct name="Troy City 1" votes="214" />
+        <Precinct name="Troy City 2" votes="197" />
+        <Precinct name="Troy City 3" votes="240" />
+        <Precinct name="Troy Rural" votes="150" />
+        <Precinct name="Birkhead" votes="170" />
+        <Precinct name="Moscow Mills City" votes="91" />
+        <Precinct name="Moscow Mills Rural" votes="490" />
+        <Precinct name="Zoar" votes="97" />
+        <Precinct name="Hawk Point" votes="96" />
+        <Precinct name="Elsberry" votes="58" />
+        <Precinct name="New Hope" votes="31" />
+        <Precinct name="Millwood" votes="40" />
+        <Precinct name="Old Monroe" votes="65" />
+        <Precinct name="Winfield" votes="154" />
+        <Precinct name="Brussels" votes="90" />
+        <Precinct name="Briscoe" votes="72" />
+        <Precinct name="Whiteside" votes="22" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="10218">
+        <Precinct name="Troy City 1" votes="464" />
+        <Precinct name="Troy City 2" votes="441" />
+        <Precinct name="Troy City 3" votes="577" />
+        <Precinct name="Troy Rural" votes="580" />
+        <Precinct name="Birkhead" votes="901" />
+        <Precinct name="Moscow Mills City" votes="435" />
+        <Precinct name="Moscow Mills Rural" votes="1321" />
+        <Precinct name="Zoar" votes="353" />
+        <Precinct name="Hawk Point" votes="631" />
+        <Precinct name="Elsberry" votes="580" />
+        <Precinct name="New Hope" votes="346" />
+        <Precinct name="Millwood" votes="395" />
+        <Precinct name="Old Monroe" votes="729" />
+        <Precinct name="Winfield" votes="1223" />
+        <Precinct name="Brussels" votes="599" />
+        <Precinct name="Briscoe" votes="441" />
+        <Precinct name="Whiteside" votes="202" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="7100">
+      <VoteType name="Mail In Absentee" votes="170">
+        <Precinct name="Troy City 1" votes="21" />
+        <Precinct name="Troy City 2" votes="7" />
+        <Precinct name="Troy City 3" votes="9" />
+        <Precinct name="Troy Rural" votes="15" />
+        <Precinct name="Birkhead" votes="17" />
+        <Precinct name="Moscow Mills City" votes="10" />
+        <Precinct name="Moscow Mills Rural" votes="34" />
+        <Precinct name="Zoar" votes="5" />
+        <Precinct name="Hawk Point" votes="10" />
+        <Precinct name="Elsberry" votes="6" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="9" />
+        <Precinct name="Old Monroe" votes="2" />
+        <Precinct name="Winfield" votes="16" />
+        <Precinct name="Brussels" votes="1" />
+        <Precinct name="Briscoe" votes="7" />
+        <Precinct name="Whiteside" votes="1" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1611">
+        <Precinct name="Troy City 1" votes="184" />
+        <Precinct name="Troy City 2" votes="160" />
+        <Precinct name="Troy City 3" votes="203" />
+        <Precinct name="Troy Rural" votes="117" />
+        <Precinct name="Birkhead" votes="131" />
+        <Precinct name="Moscow Mills City" votes="62" />
+        <Precinct name="Moscow Mills Rural" votes="279" />
+        <Precinct name="Zoar" votes="73" />
+        <Precinct name="Hawk Point" votes="62" />
+        <Precinct name="Elsberry" votes="42" />
+        <Precinct name="New Hope" votes="11" />
+        <Precinct name="Millwood" votes="21" />
+        <Precinct name="Old Monroe" votes="33" />
+        <Precinct name="Winfield" votes="118" />
+        <Precinct name="Brussels" votes="62" />
+        <Precinct name="Briscoe" votes="50" />
+        <Precinct name="Whiteside" votes="3" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="5319">
+        <Precinct name="Troy City 1" votes="285" />
+        <Precinct name="Troy City 2" votes="278" />
+        <Precinct name="Troy City 3" votes="331" />
+        <Precinct name="Troy Rural" votes="267" />
+        <Precinct name="Birkhead" votes="483" />
+        <Precinct name="Moscow Mills City" votes="310" />
+        <Precinct name="Moscow Mills Rural" votes="776" />
+        <Precinct name="Zoar" votes="164" />
+        <Precinct name="Hawk Point" votes="278" />
+        <Precinct name="Elsberry" votes="322" />
+        <Precinct name="New Hope" votes="162" />
+        <Precinct name="Millwood" votes="156" />
+        <Precinct name="Old Monroe" votes="320" />
+        <Precinct name="Winfield" votes="586" />
+        <Precinct name="Brussels" votes="289" />
+        <Precinct name="Briscoe" votes="194" />
+        <Precinct name="Whiteside" votes="118" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="24" text="MISSOURI PROPOSITION A" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="932">
+      <Precinct name="Troy City 1" votes="49" />
+      <Precinct name="Troy City 2" votes="75" />
+      <Precinct name="Troy City 3" votes="56" />
+      <Precinct name="Troy Rural" votes="56" />
+      <Precinct name="Birkhead" votes="80" />
+      <Precinct name="Moscow Mills City" votes="43" />
+      <Precinct name="Moscow Mills Rural" votes="146" />
+      <Precinct name="Zoar" votes="29" />
+      <Precinct name="Hawk Point" votes="39" />
+      <Precinct name="Elsberry" votes="44" />
+      <Precinct name="New Hope" votes="25" />
+      <Precinct name="Millwood" votes="28" />
+      <Precinct name="Old Monroe" votes="74" />
+      <Precinct name="Winfield" votes="100" />
+      <Precinct name="Brussels" votes="42" />
+      <Precinct name="Briscoe" votes="31" />
+      <Precinct name="Whiteside" votes="15" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="21">
+      <Precinct name="Troy City 1" votes="1" />
+      <Precinct name="Troy City 2" votes="1" />
+      <Precinct name="Troy City 3" votes="4" />
+      <Precinct name="Troy Rural" votes="2" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="2" />
+      <Precinct name="Moscow Mills Rural" votes="2" />
+      <Precinct name="Zoar" votes="1" />
+      <Precinct name="Hawk Point" votes="2" />
+      <Precinct name="Elsberry" votes="1" />
+      <Precinct name="New Hope" votes="1" />
+      <Precinct name="Millwood" votes="1" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="2" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+      <Precinct name="FEDERAL-STATE - 01" votes="0" />
+      <Precinct name="FEDERAL-STATE - 02" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="9689">
+      <VoteType name="Mail In Absentee" votes="113">
+        <Precinct name="Troy City 1" votes="5" />
+        <Precinct name="Troy City 2" votes="5" />
+        <Precinct name="Troy City 3" votes="10" />
+        <Precinct name="Troy Rural" votes="13" />
+        <Precinct name="Birkhead" votes="16" />
+        <Precinct name="Moscow Mills City" votes="1" />
+        <Precinct name="Moscow Mills Rural" votes="14" />
+        <Precinct name="Zoar" votes="11" />
+        <Precinct name="Hawk Point" votes="5" />
+        <Precinct name="Elsberry" votes="3" />
+        <Precinct name="New Hope" votes="2" />
+        <Precinct name="Millwood" votes="4" />
+        <Precinct name="Old Monroe" votes="4" />
+        <Precinct name="Winfield" votes="12" />
+        <Precinct name="Brussels" votes="3" />
+        <Precinct name="Briscoe" votes="2" />
+        <Precinct name="Whiteside" votes="3" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1663">
+        <Precinct name="Troy City 1" votes="183" />
+        <Precinct name="Troy City 2" votes="113" />
+        <Precinct name="Troy City 3" votes="166" />
+        <Precinct name="Troy Rural" votes="104" />
+        <Precinct name="Birkhead" votes="125" />
+        <Precinct name="Moscow Mills City" votes="64" />
+        <Precinct name="Moscow Mills Rural" votes="358" />
+        <Precinct name="Zoar" votes="78" />
+        <Precinct name="Hawk Point" votes="72" />
+        <Precinct name="Elsberry" votes="38" />
+        <Precinct name="New Hope" votes="18" />
+        <Precinct name="Millwood" votes="31" />
+        <Precinct name="Old Monroe" votes="56" />
+        <Precinct name="Winfield" votes="122" />
+        <Precinct name="Brussels" votes="63" />
+        <Precinct name="Briscoe" votes="55" />
+        <Precinct name="Whiteside" votes="17" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="7913">
+        <Precinct name="Troy City 1" votes="343" />
+        <Precinct name="Troy City 2" votes="324" />
+        <Precinct name="Troy City 3" votes="447" />
+        <Precinct name="Troy Rural" votes="465" />
+        <Precinct name="Birkhead" votes="696" />
+        <Precinct name="Moscow Mills City" votes="320" />
+        <Precinct name="Moscow Mills Rural" votes="1073" />
+        <Precinct name="Zoar" votes="299" />
+        <Precinct name="Hawk Point" votes="496" />
+        <Precinct name="Elsberry" votes="418" />
+        <Precinct name="New Hope" votes="266" />
+        <Precinct name="Millwood" votes="301" />
+        <Precinct name="Old Monroe" votes="546" />
+        <Precinct name="Winfield" votes="973" />
+        <Precinct name="Brussels" votes="433" />
+        <Precinct name="Briscoe" votes="359" />
+        <Precinct name="Whiteside" votes="154" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="9891">
+      <VoteType name="Mail In Absentee" votes="285">
+        <Precinct name="Troy City 1" votes="36" />
+        <Precinct name="Troy City 2" votes="11" />
+        <Precinct name="Troy City 3" votes="17" />
+        <Precinct name="Troy Rural" votes="29" />
+        <Precinct name="Birkhead" votes="25" />
+        <Precinct name="Moscow Mills City" votes="18" />
+        <Precinct name="Moscow Mills Rural" votes="48" />
+        <Precinct name="Zoar" votes="8" />
+        <Precinct name="Hawk Point" votes="13" />
+        <Precinct name="Elsberry" votes="18" />
+        <Precinct name="New Hope" votes="2" />
+        <Precinct name="Millwood" votes="10" />
+        <Precinct name="Old Monroe" votes="2" />
+        <Precinct name="Winfield" votes="29" />
+        <Precinct name="Brussels" votes="5" />
+        <Precinct name="Briscoe" votes="11" />
+        <Precinct name="Whiteside" votes="3" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2199">
+        <Precinct name="Troy City 1" votes="221" />
+        <Precinct name="Troy City 2" votes="229" />
+        <Precinct name="Troy City 3" votes="277" />
+        <Precinct name="Troy Rural" votes="157" />
+        <Precinct name="Birkhead" votes="182" />
+        <Precinct name="Moscow Mills City" votes="82" />
+        <Precinct name="Moscow Mills Rural" votes="400" />
+        <Precinct name="Zoar" votes="91" />
+        <Precinct name="Hawk Point" votes="86" />
+        <Precinct name="Elsberry" votes="61" />
+        <Precinct name="New Hope" votes="23" />
+        <Precinct name="Millwood" votes="31" />
+        <Precinct name="Old Monroe" votes="39" />
+        <Precinct name="Winfield" votes="155" />
+        <Precinct name="Brussels" votes="90" />
+        <Precinct name="Briscoe" votes="67" />
+        <Precinct name="Whiteside" votes="8" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="7407">
+        <Precinct name="Troy City 1" votes="393" />
+        <Precinct name="Troy City 2" votes="365" />
+        <Precinct name="Troy City 3" votes="443" />
+        <Precinct name="Troy Rural" votes="374" />
+        <Precinct name="Birkhead" votes="665" />
+        <Precinct name="Moscow Mills City" votes="422" />
+        <Precinct name="Moscow Mills Rural" votes="994" />
+        <Precinct name="Zoar" votes="214" />
+        <Precinct name="Hawk Point" votes="399" />
+        <Precinct name="Elsberry" votes="479" />
+        <Precinct name="New Hope" votes="234" />
+        <Precinct name="Millwood" votes="239" />
+        <Precinct name="Old Monroe" votes="486" />
+        <Precinct name="Winfield" votes="816" />
+        <Precinct name="Brussels" votes="450" />
+        <Precinct name="Briscoe" votes="277" />
+        <Precinct name="Whiteside" votes="157" />
+        <Precinct name="FEDERAL-STATE - 01" votes="0" />
+        <Precinct name="FEDERAL-STATE - 02" votes="0" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="19" text="LINCOLN COUNTY AMBULANCE DISTRICT, PROPOSITION EMS" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="17">
+    <VoteType name="Undervotes" votes="727">
+      <Precinct name="Troy City 1" votes="52" />
+      <Precinct name="Troy City 2" votes="32" />
+      <Precinct name="Troy City 3" votes="55" />
+      <Precinct name="Troy Rural" votes="52" />
+      <Precinct name="Birkhead" votes="66" />
+      <Precinct name="Moscow Mills City" votes="33" />
+      <Precinct name="Moscow Mills Rural" votes="125" />
+      <Precinct name="Zoar" votes="24" />
+      <Precinct name="Hawk Point" votes="32" />
+      <Precinct name="Elsberry" votes="28" />
+      <Precinct name="New Hope" votes="13" />
+      <Precinct name="Millwood" votes="26" />
+      <Precinct name="Old Monroe" votes="49" />
+      <Precinct name="Winfield" votes="69" />
+      <Precinct name="Brussels" votes="30" />
+      <Precinct name="Briscoe" votes="31" />
+      <Precinct name="Whiteside" votes="10" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="10">
+      <Precinct name="Troy City 1" votes="0" />
+      <Precinct name="Troy City 2" votes="0" />
+      <Precinct name="Troy City 3" votes="0" />
+      <Precinct name="Troy Rural" votes="0" />
+      <Precinct name="Birkhead" votes="1" />
+      <Precinct name="Moscow Mills City" votes="0" />
+      <Precinct name="Moscow Mills Rural" votes="2" />
+      <Precinct name="Zoar" votes="1" />
+      <Precinct name="Hawk Point" votes="2" />
+      <Precinct name="Elsberry" votes="2" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Millwood" votes="0" />
+      <Precinct name="Old Monroe" votes="0" />
+      <Precinct name="Winfield" votes="2" />
+      <Precinct name="Brussels" votes="0" />
+      <Precinct name="Briscoe" votes="0" />
+      <Precinct name="Whiteside" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="10459">
+      <VoteType name="Mail In Absentee" votes="180">
+        <Precinct name="Troy City 1" votes="9" />
+        <Precinct name="Troy City 2" votes="8" />
+        <Precinct name="Troy City 3" votes="16" />
+        <Precinct name="Troy Rural" votes="21" />
+        <Precinct name="Birkhead" votes="21" />
+        <Precinct name="Moscow Mills City" votes="6" />
+        <Precinct name="Moscow Mills Rural" votes="35" />
+        <Precinct name="Zoar" votes="8" />
+        <Precinct name="Hawk Point" votes="9" />
+        <Precinct name="Elsberry" votes="9" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Millwood" votes="5" />
+        <Precinct name="Old Monroe" votes="3" />
+        <Precinct name="Winfield" votes="16" />
+        <Precinct name="Brussels" votes="5" />
+        <Precinct name="Briscoe" votes="4" />
+        <Precinct name="Whiteside" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="2134">
+        <Precinct name="Troy City 1" votes="218" />
+        <Precinct name="Troy City 2" votes="193" />
+        <Precinct name="Troy City 3" votes="242" />
+        <Precinct name="Troy Rural" votes="132" />
+        <Precinct name="Birkhead" votes="180" />
+        <Precinct name="Moscow Mills City" votes="93" />
+        <Precinct name="Moscow Mills Rural" votes="437" />
+        <Precinct name="Zoar" votes="89" />
+        <Precinct name="Hawk Point" votes="73" />
+        <Precinct name="Elsberry" votes="63" />
+        <Precinct name="New Hope" votes="16" />
+        <Precinct name="Millwood" votes="31" />
+        <Precinct name="Old Monroe" votes="55" />
+        <Precinct name="Winfield" votes="162" />
+        <Precinct name="Brussels" votes="76" />
+        <Precinct name="Briscoe" votes="64" />
+        <Precinct name="Whiteside" votes="10" />
+      </VoteType>
+      <VoteType name="Election Day" votes="8145">
+        <Precinct name="Troy City 1" votes="394" />
+        <Precinct name="Troy City 2" votes="371" />
+        <Precinct name="Troy City 3" votes="488" />
+        <Precinct name="Troy Rural" votes="415" />
+        <Precinct name="Birkhead" votes="771" />
+        <Precinct name="Moscow Mills City" votes="436" />
+        <Precinct name="Moscow Mills Rural" votes="1166" />
+        <Precinct name="Zoar" votes="265" />
+        <Precinct name="Hawk Point" votes="470" />
+        <Precinct name="Elsberry" votes="506" />
+        <Precinct name="New Hope" votes="252" />
+        <Precinct name="Millwood" votes="234" />
+        <Precinct name="Old Monroe" votes="560" />
+        <Precinct name="Winfield" votes="955" />
+        <Precinct name="Brussels" votes="437" />
+        <Precinct name="Briscoe" votes="294" />
+        <Precinct name="Whiteside" votes="131" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="9337">
+      <VoteType name="Mail In Absentee" votes="214">
+        <Precinct name="Troy City 1" votes="31" />
+        <Precinct name="Troy City 2" votes="8" />
+        <Precinct name="Troy City 3" votes="12" />
+        <Precinct name="Troy Rural" votes="21" />
+        <Precinct name="Birkhead" votes="20" />
+        <Precinct name="Moscow Mills City" votes="12" />
+        <Precinct name="Moscow Mills Rural" votes="25" />
+        <Precinct name="Zoar" votes="13" />
+        <Precinct name="Hawk Point" votes="9" />
+        <Precinct name="Elsberry" votes="12" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Millwood" votes="9" />
+        <Precinct name="Old Monroe" votes="3" />
+        <Precinct name="Winfield" votes="23" />
+        <Precinct name="Brussels" votes="3" />
+        <Precinct name="Briscoe" votes="9" />
+        <Precinct name="Whiteside" votes="4" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="1728">
+        <Precinct name="Troy City 1" votes="180" />
+        <Precinct name="Troy City 2" votes="161" />
+        <Precinct name="Troy City 3" votes="195" />
+        <Precinct name="Troy Rural" votes="131" />
+        <Precinct name="Birkhead" votes="121" />
+        <Precinct name="Moscow Mills City" votes="58" />
+        <Precinct name="Moscow Mills Rural" votes="322" />
+        <Precinct name="Zoar" votes="84" />
+        <Precinct name="Hawk Point" votes="81" />
+        <Precinct name="Elsberry" votes="37" />
+        <Precinct name="New Hope" votes="28" />
+        <Precinct name="Millwood" votes="30" />
+        <Precinct name="Old Monroe" votes="39" />
+        <Precinct name="Winfield" votes="114" />
+        <Precinct name="Brussels" votes="74" />
+        <Precinct name="Briscoe" votes="58" />
+        <Precinct name="Whiteside" votes="15" />
+      </VoteType>
+      <VoteType name="Election Day" votes="7395">
+        <Precinct name="Troy City 1" votes="347" />
+        <Precinct name="Troy City 2" votes="350" />
+        <Precinct name="Troy City 3" votes="412" />
+        <Precinct name="Troy Rural" votes="428" />
+        <Precinct name="Birkhead" votes="610" />
+        <Precinct name="Moscow Mills City" votes="314" />
+        <Precinct name="Moscow Mills Rural" votes="923" />
+        <Precinct name="Zoar" votes="247" />
+        <Precinct name="Hawk Point" votes="436" />
+        <Precinct name="Elsberry" votes="405" />
+        <Precinct name="New Hope" votes="257" />
+        <Precinct name="Millwood" votes="310" />
+        <Precinct name="Old Monroe" votes="498" />
+        <Precinct name="Winfield" votes="868" />
+        <Precinct name="Brussels" votes="461" />
+        <Precinct name="Briscoe" votes="342" />
+        <Precinct name="Whiteside" votes="187" />
+      </VoteType>
+    </Choice>
+  </Contest>
+  <Contest key="22" text="ELSBERRY FIRE PROTECTION DISTRICT, PROPOSITION F" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+    <VoteType name="Undervotes" votes="30">
+      <Precinct name="Elsberry" votes="22" />
+      <Precinct name="New Hope" votes="8" />
+      <Precinct name="Brussels" votes="0" />
+    </VoteType>
+    <VoteType name="Overvotes" votes="0">
+      <Precinct name="Elsberry" votes="0" />
+      <Precinct name="New Hope" votes="0" />
+      <Precinct name="Brussels" votes="0" />
+    </VoteType>
+    <Choice key="1" text="YES" totalVotes="818">
+      <VoteType name="Mail In Absentee" votes="13">
+        <Precinct name="Elsberry" votes="8" />
+        <Precinct name="New Hope" votes="5" />
+        <Precinct name="Brussels" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="78">
+        <Precinct name="Elsberry" votes="61" />
+        <Precinct name="New Hope" votes="17" />
+        <Precinct name="Brussels" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="727">
+        <Precinct name="Elsberry" votes="487" />
+        <Precinct name="New Hope" votes="240" />
+        <Precinct name="Brussels" votes="0" />
+      </VoteType>
+    </Choice>
+    <Choice key="2" text="NO" totalVotes="542">
+      <VoteType name="Mail In Absentee" votes="6">
+        <Precinct name="Elsberry" votes="6" />
+        <Precinct name="New Hope" votes="0" />
+        <Precinct name="Brussels" votes="0" />
+      </VoteType>
+      <VoteType name="In Person Absentee" votes="41">
+        <Precinct name="Elsberry" votes="20" />
+        <Precinct name="New Hope" votes="21" />
+        <Precinct name="Brussels" votes="0" />
+      </VoteType>
+      <VoteType name="Election Day" votes="495">
+        <Precinct name="Elsberry" votes="317" />
+        <Precinct name="New Hope" votes="174" />
+        <Precinct name="Brussels" votes="4" />
+      </VoteType>
+    </Choice>
+  </Contest>
+</ElectionResult>
